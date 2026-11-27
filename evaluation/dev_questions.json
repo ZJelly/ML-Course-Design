@@ -1,0 +1,22 @@
+[
+  {"id":"D01","type":"直接查找","question":"栈为什么称为后进先出结构？","status":"可回答","reference_answer":"栈只允许在表的一端插入和删除，后进入的元素先出。","supports":[{"name":"算法与数据结构-栈.pdf","page":4,"needle":"栈的特点--后进先出"}]},
+  {"id":"D02","type":"直接查找","question":"队列的插入和删除分别在哪一端进行？","status":"可回答","reference_answer":"在表尾插入，在表头删除。","supports":[{"name":"算法与数据结构-队列.pdf","page":32,"needle":"它只允许在表尾进行插入"}]},
+  {"id":"D03","type":"直接查找","question":"少用一个存储单元的循环队列如何判断队满？","status":"可回答","reference_answer":"队尾指针的下一位置等于队头指针时判满。","supports":[{"name":"算法与数据结构-队列.pdf","page":12,"needle":"队头指针在队尾指针的下一位置上"}]},
+  {"id":"D04","type":"直接查找","question":"折半查找对数据表的顺序和存储方式有什么要求？","status":"可回答","reference_answer":"关键字有序，并采用顺序存储结构。","supports":[{"name":"算法与数据结构-查找.pdf","page":11,"needle":"要求表有序"}]},
+  {"id":"D05","type":"直接查找","question":"散列表中的冲突指什么？","status":"可回答","reference_answer":"不同关键字经哈希函数映射到同一哈希地址。","supports":[{"name":"算法与数据结构-查找.pdf","page":84,"needle":"不同的关键字映射到同一个哈希地址"}]},
+  {"id":"D06","type":"直接查找","question":"二叉树先根遍历按什么顺序访问？","status":"可回答","reference_answer":"先访问根结点，再遍历左子树，最后遍历右子树。","supports":[{"name":"算法与数据结构-树与二叉树.pdf","page":34,"needle":"按先根顺序遍历左子树"}]},
+  {"id":"D07","type":"直接查找","question":"图的深度优先搜索访问一个顶点后怎样继续？","status":"可回答","reference_answer":"继续访问该顶点未访问过的邻接点，并以它为新起点深入。","supports":[{"name":"算法与数据结构-图.pdf","page":42,"needle":"任一未访问过的邻接点"}]},
+  {"id":"D08","type":"直接查找","question":"广度优先搜索从起点访问后怎样扩展？","status":"可回答","reference_answer":"先访问起点所有邻接点，再依次访问这些邻接点尚未访问的邻接点。","supports":[{"name":"算法与数据结构-图.pdf","page":47,"needle":"首先访问Vi的所有邻接点"}]},
+  {"id":"D09","type":"直接查找","question":"Kruskal 算法选入一条边时必须避免什么？","status":"可回答","reference_answer":"避免选入会与已有边构成环的边。","supports":[{"name":"算法与数据结构-图.pdf","page":63,"needle":"两个端点不构成环"}]},
+  {"id":"D10","type":"直接查找","question":"稀疏矩阵的一个三元组需要记录非零元素的哪些信息？","status":"可回答","reference_answer":"非零元素的行号、列号和值。","supports":[{"name":"算法与数据结构.pdf","page":80,"needle":"记录它所在的行和列"}]},
+  {"id":"D11","type":"同义改写","question":"FIFO 体现哪类线性表的出入顺序？","status":"可回答","reference_answer":"队列，先进入的元素先离开。","supports":[{"name":"算法与数据结构-队列.pdf","page":5,"needle":"先进先出"}]},
+  {"id":"D12","type":"同义改写","question":"后进入的元素会先离开，这是哪种结构的特点？","status":"可回答","reference_answer":"栈。","supports":[{"name":"算法与数据结构-栈.pdf","page":32,"needle":"结构特点是后进先出"}]},
+  {"id":"D13","type":"同义改写","question":"Prim 算法每一步怎样扩展当前生成树？","status":"可回答","reference_answer":"选当前树中顶点通往未选顶点的最小权边，并加入该边和目标顶点。","supports":[{"name":"算法与数据结构-图.pdf","page":57,"needle":"每次选取当前已经生成的树中的顶点"}]},
+  {"id":"D14","type":"同义改写","question":"快速排序的一次划分如何使用枢轴？","status":"可回答","reference_answer":"把较小记录移到枢轴左边，较大记录移到右边，再将枢轴放到最终位置。","supports":[{"name":"算法与数据结构-排序.pdf","page":60,"needle":"枢轴放到最终位置"}]},
+  {"id":"D15","type":"跨段落","question":"栈和队列的插入、删除位置有什么不同？","status":"可回答","reference_answer":"栈在同一端插入和删除；队列在表尾插入、表头删除。","supports":[{"name":"算法与数据结构-栈.pdf","page":4,"needle":"栈是只能在表的一端进行插入和删除"},{"name":"算法与数据结构-队列.pdf","page":32,"needle":"它只允许在表尾进行插入"}]},
+  {"id":"D16","type":"跨段落","question":"Prim 和 Kruskal 都求什么，分别从点还是边开始扩展？","status":"可回答","reference_answer":"两者都构造最小生成树；Prim 从已选顶点向外扩展，Kruskal 按边权从小到大选边且不成环。","supports":[{"name":"算法与数据结构-图.pdf","page":57,"needle":"Prim算法（从点到边）"},{"name":"算法与数据结构-图.pdf","page":63,"needle":"Kruskal算法（从边到点）"}]},
+  {"id":"D17","type":"易混淆","question":"二叉排序树的中序遍历得到递减序列吗？","status":"可回答","reference_answer":"不是；按资料中左小右大的定义，中序访问序列为键值递增。","supports":[{"name":"算法与数据结构-查找.pdf","page":33,"needle":"键值的递增序列"}]},
+  {"id":"D18","type":"无答案","question":"明天北京天气怎么样？","status":"无答案","reference_answer":"资料未提供天气信息，应拒答。","supports":[]},
+  {"id":"D19","type":"无答案","question":"学校图书馆今天几点闭馆？","status":"无答案","reference_answer":"资料未提供图书馆当日开放时间，应拒答。","supports":[]},
+  {"id":"D20","type":"无答案","question":"这门课程 2026 年期末考试的具体日期是哪天？","status":"无答案","reference_answer":"资料未提供该考试日期，应拒答。","supports":[]}
+]

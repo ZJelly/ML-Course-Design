@@ -1,0 +1,19 @@
+{
+  "questions": 30,
+  "answerable": 25,
+  "negative": 5,
+  "marked_points": 31,
+  "point_recall": {
+    "bm25": 0.7742,
+    "semantic": 0.7097,
+    "hybrid": 0.7742,
+    "selected": 0.8387
+  },
+  "full_selected_coverage": 0.84,
+  "negative_substantive_answer_count": 0,
+  "answerable_refusal_count": 3,
+  "error_count": 1,
+  "retrieval_p50_s": 0.042,
+  "total_p50_s": 31.401,
+  "total_p95_s": 52.338
+}

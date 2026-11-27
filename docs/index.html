@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>可溯源资料问答</title>
+  <link rel="stylesheet" href="./style.css?v=reader1"><script type="module" src="./site.js?v=reader2"></script>
+</head>
+<body>
+<div class="app-layout">
+  <aside class="library" aria-label="知识库">
+    <h2>知识库</h2>
+    <p id="index-status" role="status">正在读取资料…</p>
+    <details class="upload-panel" id="upload-panel" hidden open><summary>添加文档</summary>
+      <form id="upload-form"><label for="upload-file">PDF、DOCX、MD 或 TXT，最大 150 MiB</label><input id="upload-file" type="file" accept=".pdf,.docx,.md,.txt" required><button id="upload-button" type="submit">上传并导入</button></form>
+      <p id="upload-status" role="status" aria-live="polite"></p>
+    </details>
+    <details class="document-folder" open><summary>已导入文档</summary><ul id="document-list"></ul></details>
+    <details class="help"><summary>运行说明</summary><p>本机启动后可使用 Qwen 完整问答；GitHub Pages 提供关键词检索和原文查看。</p><p>页码以 PDF 阅读器显示为准，扫描文字可能有识别误差。</p><p id="runtime-status"></p><a id="source-link" href="../README.md">源码与运行步骤</a></details>
+  </aside>
+  <main class="question-workspace">
+    <header class="workspace-header">
+      <h1>可溯源资料问答</h1><a class="records-link" href="./local-test.html">测试记录</a>
+    </header>
+    <form id="search-form">
+      <label for="question">问题</label>
+      <textarea id="question" name="question" rows="2" required maxlength="2000" placeholder="关于这些资料，你想了解什么？"></textarea>
+      <div class="form-actions"><button id="ask-button" type="submit" disabled>提问</button><button id="quick-button" type="submit" name="mode" value="quick" hidden>查原文</button><span id="search-status" role="status" aria-live="polite"></span></div>
+    </form>
+    <section id="answer-section" hidden aria-live="polite"><h2>回答</h2><p id="answer-status" class="muted"></p><div id="answer-text"></div></section>
+    <section id="evidence-section" hidden><div class="section-heading"><h2 id="evidence-title">引用原文</h2><span id="result-count" class="muted"></span></div><div id="evidence-list"></div></section>
+    <details id="retrieval-details" hidden><summary>检索详情</summary><div id="candidate-list"></div></details>
+    <details id="prompt-section" hidden><summary>调试信息</summary><p class="muted" id="prompt-note"></p><h3>系统提示词</h3><pre id="system-prompt"></pre><h3>问题与证据预览</h3><pre id="user-prompt"></pre></details>
+  </main>
+</div>
+</body>
+</html>

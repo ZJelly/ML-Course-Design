@@ -1,0 +1,65 @@
+[
+  {
+    "name": "算法与数据结构-图.pdf",
+    "status": "ok",
+    "chunks": 135,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构-排序.pdf",
+    "status": "ok",
+    "chunks": 123,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构-查找.pdf",
+    "status": "ok",
+    "chunks": 119,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构-栈.pdf",
+    "status": "ok",
+    "chunks": 38,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构-树与二叉树.pdf",
+    "status": "ok",
+    "chunks": 80,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构-线性表.pdf",
+    "status": "ok",
+    "chunks": 64,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构-绪论.pdf",
+    "status": "ok",
+    "chunks": 57,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构-队列.pdf",
+    "status": "ok",
+    "chunks": 40,
+    "reused": true,
+    "error": null
+  },
+  {
+    "name": "算法与数据结构.pdf",
+    "status": "ok",
+    "chunks": 785,
+    "reused": true,
+    "error": null
+  }
+]

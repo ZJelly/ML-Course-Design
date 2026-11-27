@@ -1,0 +1,235 @@
+{
+  "reviewer": "Codex 对逐题答案与引文的初步语义审阅；不是独立人工盲判",
+  "method": "逐题对照冻结参考要点、显示的结论与所引原句；24 条引文均核对原 PDF 页，17 条直接匹配文字层，7 条目视原页图。语义支持仍为 Codex 初步判断，待本人独立复核。",
+  "answer_correct": 20,
+  "answerable": 25,
+  "supported_claims": 22,
+  "displayed_claims": 24,
+  "questions": [
+    {
+      "id": "N01",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N02",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N03",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N04",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": "标注教材第125页未入选，但树课件第61页的引文直接支持回答。"
+    },
+    {
+      "id": "N05",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N06",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N07",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N08",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N09",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N10",
+      "answer_correct_agent": false,
+      "claim_supported_agent": [],
+      "note": "可回答但检索初筛错拒。"
+    },
+    {
+      "id": "N11",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": "标注课件第18页未入选，教材第31页提供等价原句。"
+    },
+    {
+      "id": "N12",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N13",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N14",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N15",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": "所问叶子位置已回答；模型额外列出无关缺口，状态误为 partial。"
+    },
+    {
+      "id": "N16",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N17",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N18",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        false,
+        false
+      ],
+      "note": "两条结论的内容符合常识和教材，但第一条引文讲删除、第二条只讲表头删除，均不足以支撑所述中间插入/删除。已目视核对教材 PDF 第30、31页。"
+    },
+    {
+      "id": "N19",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N20",
+      "answer_correct_agent": false,
+      "claim_supported_agent": [],
+      "note": "两个要点均入选证据，但初筛错拒。"
+    },
+    {
+      "id": "N21",
+      "answer_correct_agent": false,
+      "claim_supported_agent": [],
+      "note": "两个要点均入选证据，但初筛错拒。"
+    },
+    {
+      "id": "N22",
+      "answer_correct_agent": false,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": "只回答左孩子情形，漏右孩子。"
+    },
+    {
+      "id": "N23",
+      "answer_correct_agent": false,
+      "claim_supported_agent": [],
+      "note": "模型引文未出现在所指证据，程序报错并未显示结论。"
+    },
+    {
+      "id": "N24",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": "已答出不存在回路；模型还输出字面量“没有证据的要点”作为缺口，状态误为 partial。"
+    },
+    {
+      "id": "N25",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [
+        true
+      ],
+      "note": ""
+    },
+    {
+      "id": "N26",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [],
+      "note": ""
+    },
+    {
+      "id": "N27",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [],
+      "note": ""
+    },
+    {
+      "id": "N28",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [],
+      "note": ""
+    },
+    {
+      "id": "N29",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [],
+      "note": ""
+    },
+    {
+      "id": "N30",
+      "answer_correct_agent": true,
+      "claim_supported_agent": [],
+      "note": ""
+    }
+  ]
+}

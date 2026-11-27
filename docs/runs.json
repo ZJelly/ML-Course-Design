@@ -1,0 +1,1899 @@
+{
+  "kind": "frozen-holdout-first-run",
+  "date": "2026-11-25",
+  "runs": [
+    {
+      "id": "N01",
+      "type": "直接",
+      "question": "维尔特提出的程序、算法和数据结构之间是什么关系？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "程序等于算法加上数据结构 [5e0dd883f59aeac58f71]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "程序等于算法加上数据结构",
+          "quote": "程序=算法+数据结构",
+          "source": {
+            "id": "5e0dd883f59aeac58f71",
+            "name": "算法与数据结构-绪论.pdf",
+            "page": 3
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "42a0488fe21242504a0f",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 3
+        },
+        {
+          "id": "91801e4868c071833ed0",
+          "name": "算法与数据结构.pdf",
+          "page": 11
+        },
+        {
+          "id": "0e821d744776cf21922d",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 18
+        },
+        {
+          "id": "f6e0d3b8c2479ad1fe9e",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 23
+        },
+        {
+          "id": "448007cf20bd09976add",
+          "name": "算法与数据结构.pdf",
+          "page": 22
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 13.136,
+      "total_s": 52.338
+    },
+    {
+      "id": "N02",
+      "type": "直接",
+      "question": "单循环链表的最后一个结点的指针指向哪里？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "表中最后一个结点的指针域指向头结点，整个链表形成一个环。 [fcebd8dfbc4722d8f0f9]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "表中最后一个结点的指针域指向头结点，整个链表形成一个环。",
+          "quote": "循环链表的特点是表中最后一个结点的指针域指向头结点，整个链表形成一个环。",
+          "source": {
+            "id": "fcebd8dfbc4722d8f0f9",
+            "name": "算法与数据结构-线性表.pdf",
+            "page": 47
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "1ab321d0797c150e6dce",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 47
+        },
+        {
+          "id": "fda5b109078f0b1b8274",
+          "name": "算法与数据结构.pdf",
+          "page": 44
+        },
+        {
+          "id": "02a6c7d9894dfccdf2d7",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 50
+        },
+        {
+          "id": "9d915d7ea48da6f00694",
+          "name": "算法与数据结构.pdf",
+          "page": 46
+        },
+        {
+          "id": "cd4c80737794aae97f26",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 48
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.084,
+      "total_s": 32.629
+    },
+    {
+      "id": "N03",
+      "type": "直接",
+      "question": "二叉链表结点中的两个指针域分别指向什么？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "两个指针域分别指向其左、右子树根结点 [5837104e84074bf89c3d]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "两个指针域分别指向其左、右子树根结点",
+          "quote": "二叉树的结点结构由结点信息域及分别指向其左、右子树根结点\n的两个指针域构成，这种存储二叉树的结点结构称为二叉链表",
+          "source": {
+            "id": "5837104e84074bf89c3d",
+            "name": "算法与数据结构-树与二叉树.pdf",
+            "page": 26
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "a325d75115f92d4495f9",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 26
+        },
+        {
+          "id": "02a6c7d9894dfccdf2d7",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 50
+        },
+        {
+          "id": "e0ba3aa3d51c38c04303",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 28
+        },
+        {
+          "id": "ea6cd192b6a3b38a2843",
+          "name": "算法与数据结构.pdf",
+          "page": 105
+        },
+        {
+          "id": "1ab321d0797c150e6dce",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 47
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.058,
+      "total_s": 18.893
+    },
+    {
+      "id": "N04",
+      "type": "直接",
+      "question": "二叉树的带权路径长度 WPL 怎样计算？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "树的带权路径长度（WPL）为每个叶子的路径长度与该叶子权值乘积之和。 [931f78446f5de5999f97]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "树的带权路径长度（WPL）为每个叶子的路径长度与该叶子权值乘积之和。",
+          "quote": "那么树的带权路径\n长度（WPL）为每个叶\n子的路径长度与该叶子\n权值乘积之和。",
+          "source": {
+            "id": "931f78446f5de5999f97",
+            "name": "算法与数据结构-树与二叉树.pdf",
+            "page": 61
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "4caaa2af448761e354fa",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 61
+        },
+        {
+          "id": "56614ea59bb9e5a2e5dd",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 63
+        },
+        {
+          "id": "d4531cc7943d12f5dabd",
+          "name": "算法与数据结构.pdf",
+          "page": 125
+        },
+        {
+          "id": "1935c38b0a252e7543e4",
+          "name": "算法与数据结构.pdf",
+          "page": 126
+        },
+        {
+          "id": "52394420b989d02ffadb",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 60
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          false
+        ]
+      },
+      "retrieval_s": 0.047,
+      "total_s": 37.938
+    },
+    {
+      "id": "N05",
+      "type": "直接",
+      "question": "有向图中一条弧的弧头位于箭头的哪一端？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "弧头（终端点）：箭头端； [365becde1158c222c4f1]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "弧头（终端点）：箭头端；",
+          "quote": "弧 头（终端点）：箭头端；",
+          "source": {
+            "id": "365becde1158c222c4f1",
+            "name": "算法与数据结构-图.pdf",
+            "page": 7
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "59b49625e20e48a351d3",
+          "name": "算法与数据结构-图.pdf",
+          "page": 7
+        },
+        {
+          "id": "c98d2c94aac46b77e5e3",
+          "name": "算法与数据结构.pdf",
+          "page": 164
+        },
+        {
+          "id": "cc7262d8df3ac956d987",
+          "name": "算法与数据结构.pdf",
+          "page": 135
+        },
+        {
+          "id": "9972384dbb95e689b9b7",
+          "name": "算法与数据结构-图.pdf",
+          "page": 34
+        },
+        {
+          "id": "3cebf59042ad52ba7c52",
+          "name": "算法与数据结构.pdf",
+          "page": 134
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.042,
+      "total_s": 40.232
+    },
+    {
+      "id": "N06",
+      "type": "直接",
+      "question": "拓扑排序每轮从当前图中选择哪种顶点输出？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "从AOV网中选择一个没有前驱的顶点（该顶点的入度为0）并且输出它 [000cf6d7856f48daa468]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "从AOV网中选择一个没有前驱的顶点（该顶点的入度为0）并且输出它",
+          "quote": "从AOV网中选择一个没有前驱的顶点（该顶点的入度为0）并且输出它；",
+          "source": {
+            "id": "000cf6d7856f48daa468",
+            "name": "算法与数据结构-图.pdf",
+            "page": 76
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "c3a54f350b80b98de6c6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 76
+        },
+        {
+          "id": "2a3f5d0d977baaf01cd9",
+          "name": "算法与数据结构-图.pdf",
+          "page": 75
+        },
+        {
+          "id": "affaa7e41d3ac89e2708",
+          "name": "算法与数据结构-图.pdf",
+          "page": 77
+        },
+        {
+          "id": "38840d0935deba484f78",
+          "name": "算法与数据结构.pdf",
+          "page": 157
+        },
+        {
+          "id": "1c64f89b9083fa754e5a",
+          "name": "算法与数据结构-图.pdf",
+          "page": 74
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.035,
+      "total_s": 25.853
+    },
+    {
+      "id": "N07",
+      "type": "直接",
+      "question": "分块查找确定目标所在块以后，块内通常用什么方法查找？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "进一步用顺序查找法，在相应块内查找关键字为k的元素。 [466c02032d5ea06dfedd]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "进一步用顺序查找法，在相应块内查找关键字为k的元素。",
+          "quote": "进一步用顺序查找法，在相应块内查找关键字为k的元素。",
+          "source": {
+            "id": "466c02032d5ea06dfedd",
+            "name": "算法与数据结构-查找.pdf",
+            "page": 29
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "b3f20f82021efcb60810",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 29
+        },
+        {
+          "id": "a961ab1d9e48aae52ddf",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 30
+        },
+        {
+          "id": "960ac51b7c12b85f3fbf",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 28
+        },
+        {
+          "id": "852e96884f6f33f6afdc",
+          "name": "算法与数据结构.pdf",
+          "page": 175
+        },
+        {
+          "id": "17cb9a19e422aad635c8",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 5
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.043,
+      "total_s": 27.3
+    },
+    {
+      "id": "N08",
+      "type": "直接",
+      "question": "大顶堆建成后，整个序列的最大值位于哪里？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "整个序列的最大值就是堆顶的根节点 [eda7945ae515b20bc580]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "整个序列的最大值就是堆顶的根节点",
+          "quote": "整个序列\n的最大值就是堆顶的根节点",
+          "source": {
+            "id": "eda7945ae515b20bc580",
+            "name": "算法与数据结构-排序.pdf",
+            "page": 79
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "b06280f2ecb76fd5f3db",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 79
+        },
+        {
+          "id": "28b7b6aefc4fd96e425e",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 80
+        },
+        {
+          "id": "6a94d7f9b192a9f41496",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 78
+        },
+        {
+          "id": "7eaeda62988f43275990",
+          "name": "算法与数据结构.pdf",
+          "page": 199
+        },
+        {
+          "id": "8f8706bbd7dbe84daef8",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 92
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.032,
+      "total_s": 26.881
+    },
+    {
+      "id": "N09",
+      "type": "直接",
+      "question": "基数排序每一趟关注关键字的多少位？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "每趟只关注关键字的一位 [773e1538b3b8be8c76aa]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "每趟只关注关键字的一位",
+          "quote": "每趟只关注关键字的一位，最终实现整体有序。",
+          "source": {
+            "id": "773e1538b3b8be8c76aa",
+            "name": "算法与数据结构-排序.pdf",
+            "page": 104
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "e7e3ba8d3be16efdb446",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 104
+        },
+        {
+          "id": "e409651628dd6a31b863",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 105
+        },
+        {
+          "id": "541441d67e7969db7159",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 117
+        },
+        {
+          "id": "414d230b52cf3033cbc4",
+          "name": "算法与数据结构.pdf",
+          "page": 202
+        },
+        {
+          "id": "878a0c865f7bec047edc",
+          "name": "算法与数据结构.pdf",
+          "page": 205
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.383,
+      "total_s": 33.731
+    },
+    {
+      "id": "N10",
+      "type": "直接",
+      "question": "教材所说的主关键字有什么识别作用？",
+      "expected_status": "可回答",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "检索证据不足"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "60e5e73714107472d229",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 4
+        },
+        {
+          "id": "a821ec04d57ebbb9edf9",
+          "name": "算法与数据结构.pdf",
+          "page": 191
+        },
+        {
+          "id": "bbb208a2759663f6bac3",
+          "name": "算法与数据结构.pdf",
+          "page": 175
+        },
+        {
+          "id": "cab98cf6bf5dec3ee51a",
+          "name": "算法与数据结构.pdf",
+          "page": 198
+        },
+        {
+          "id": "0244d2f4e5bf59fa643e",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 44
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          false
+        ],
+        "semantic": [
+          false
+        ],
+        "hybrid": [
+          false
+        ],
+        "selected": [
+          false
+        ]
+      },
+      "retrieval_s": 0.033,
+      "total_s": 0.087
+    },
+    {
+      "id": "N11",
+      "type": "改写",
+      "question": "从顺序表末尾删除元素时，还需要搬动其余元素吗？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "当删除顺序表的表尾元素时，无须移动元素，即所需移动元素的次数为0。 [01e1c3650f4312af23e8]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "当删除顺序表的表尾元素时，无须移动元素，即所需移动元素的次数为0。",
+          "quote": "当删除顺序表的表尾元素时，无须移动元素，即所需移动元素的次数为0；而当删除\n顺序表的表头元素时，需将表中位于1~n一1位置上的元素都前移，即所需移动元素的次\n数为n—1。",
+          "source": {
+            "id": "01e1c3650f4312af23e8",
+            "name": "算法与数据结构.pdf",
+            "page": 31
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "61b3f144355ac70f9696",
+          "name": "算法与数据结构.pdf",
+          "page": 44
+        },
+        {
+          "id": "d77f8986d06848ca5994",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 21
+        },
+        {
+          "id": "7e7c6fe8f2c7e4f58b2f",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 20
+        },
+        {
+          "id": "13f7b8a318d6abdd63af",
+          "name": "算法与数据结构.pdf",
+          "page": 31
+        },
+        {
+          "id": "e1f111c304fba3dd0588",
+          "name": "算法与数据结构.pdf",
+          "page": 62
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          false
+        ],
+        "semantic": [
+          false
+        ],
+        "hybrid": [
+          false
+        ],
+        "selected": [
+          false
+        ]
+      },
+      "retrieval_s": 0.041,
+      "total_s": 47.069
+    },
+    {
+      "id": "N12",
+      "type": "改写",
+      "question": "二叉树按层次遍历时，同一层的结点按什么方向访问？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "从左到右依次访问同一层的全部结点 [c09b5f276abb840793b5]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "从左到右依次访问同一层的全部结点",
+          "quote": "具体做法是：首先访问处于\n第一层的根结点，然后从左到右依次访问处于第二层的全部结点，再从左到右依次访问第\n三层的全部结点，以此类推，最后从左到右依次访问最下层的全部结点。",
+          "source": {
+            "id": "c09b5f276abb840793b5",
+            "name": "算法与数据结构.pdf",
+            "page": 113
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "fcfdcc329eb69457605f",
+          "name": "算法与数据结构.pdf",
+          "page": 113
+        },
+        {
+          "id": "9a4a09c1fd70c3eaf599",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 44
+        },
+        {
+          "id": "d4480e2ac7128affe3e7",
+          "name": "算法与数据结构.pdf",
+          "page": 107
+        },
+        {
+          "id": "48311c384b29444c75b4",
+          "name": "算法与数据结构.pdf",
+          "page": 111
+        },
+        {
+          "id": "19c44893db8c9fd8962a",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 33
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          false
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.034,
+      "total_s": 48.924
+    },
+    {
+      "id": "N13",
+      "type": "改写",
+      "question": "有向图中两个顶点互相都有路径可达，属于什么连通关系？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "有向图中若任意一对顶点Vi到Vj（i≠j）均有从Vi到Vj和从Vj到Vi的路径，则称该有向图是强连通图 [f94ac24a3255ccc43ae8]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "有向图中若任意一对顶点Vi到Vj（i≠j）均有从Vi到Vj和从Vj到Vi的路径，则称该有向图是强连通图",
+          "quote": "●强连通图--有向图中，若图中任意一对顶点Vi到Vj（i≠j）均有从一个顶点Vi到另一\n个顶点Vj的路径，也有从Vj到Vi的路径，则称该有向图是强连通图",
+          "source": {
+            "id": "f94ac24a3255ccc43ae8",
+            "name": "算法与数据结构-图.pdf",
+            "page": 19
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "b3896aae29f2493f8681",
+          "name": "算法与数据结构-图.pdf",
+          "page": 18
+        },
+        {
+          "id": "fdfdf9644bbfa2645637",
+          "name": "算法与数据结构-图.pdf",
+          "page": 17
+        },
+        {
+          "id": "18b308f699e68795fc37",
+          "name": "算法与数据结构-图.pdf",
+          "page": 19
+        },
+        {
+          "id": "eec6d6803e2f4dce858f",
+          "name": "算法与数据结构.pdf",
+          "page": 136
+        },
+        {
+          "id": "b28db9fa3632ea32a822",
+          "name": "算法与数据结构.pdf",
+          "page": 137
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          false
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.038,
+      "total_s": 42.053
+    },
+    {
+      "id": "N14",
+      "type": "改写",
+      "question": "图的边带有权值时，这类图叫什么？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "边上带权的图称之为网图。 [b8aabd1c3fa6cd1e1f7f]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "边上带权的图称之为网图。",
+          "quote": "边上带权的图称之为网图；",
+          "source": {
+            "id": "b8aabd1c3fa6cd1e1f7f",
+            "name": "算法与数据结构-图.pdf",
+            "page": 13
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "8030389681015c94cdb9",
+          "name": "算法与数据结构-图.pdf",
+          "page": 13
+        },
+        {
+          "id": "67315530ec5896eb2376",
+          "name": "算法与数据结构.pdf",
+          "page": 136
+        },
+        {
+          "id": "52394420b989d02ffadb",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 60
+        },
+        {
+          "id": "f3d14486a4e36e44a0d9",
+          "name": "算法与数据结构.pdf",
+          "page": 137
+        },
+        {
+          "id": "8502b206df91ff831b3e",
+          "name": "算法与数据结构.pdf",
+          "page": 165
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.029,
+      "total_s": 30.173
+    },
+    {
+      "id": "N15",
+      "type": "改写",
+      "question": "往二叉排序树里新加一个结点，它最终处在树的什么位置？",
+      "expected_status": "可回答",
+      "status": "partial",
+      "mode": "api",
+      "answer": "新插入的结点一定是一个新添加的叶子结点，并且是查找不成功时查找路径上访问的最后一个结点的左孩子或右孩子。 [b07e90fc5302e5c940d1]\n未能从资料确认：它最终处在树的什么位置的具体位置描述，如左子树或右子树、深度、层次等",
+      "error": null,
+      "missing": [
+        "它最终处在树的什么位置的具体位置描述，如左子树或右子树、深度、层次等"
+      ],
+      "claims": [
+        {
+          "text": "新插入的结点一定是一个新添加的叶子结点，并且是查找不成功时查找路径上访问的最后一个结点的左孩子或右孩子。",
+          "quote": "新插入的结点一定是一个新添加的叶子结点，并且是查找不成功时查找\n路径上访问的最后一个结点的左孩子或右孩子。",
+          "source": {
+            "id": "b07e90fc5302e5c940d1",
+            "name": "算法与数据结构-查找.pdf",
+            "page": 38
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "041a602f5d5f8a367780",
+          "name": "算法与数据结构.pdf",
+          "page": 177
+        },
+        {
+          "id": "4016aa933b32b3233abf",
+          "name": "算法与数据结构.pdf",
+          "page": 190
+        },
+        {
+          "id": "8d7623ee0d9f809feb72",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 22
+        },
+        {
+          "id": "17a59b8c2a88159d4c5c",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 38
+        },
+        {
+          "id": "bd5d5f850200779ba552",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 33
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          false
+        ],
+        "hybrid": [
+          false
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.033,
+      "total_s": 42.279
+    },
+    {
+      "id": "N16",
+      "type": "改写",
+      "question": "AOV 网中，活动由顶点还是边表示？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "在AOV网中，顶点表示活动，有向边表示活动之间的优先关系。 [a8a85ed55db352705920]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "在AOV网中，顶点表示活动，有向边表示活动之间的优先关系。",
+          "quote": "若以图中的顶点表示活动，有向边表示活动之间的优先关系，则这样活动在顶\n点上的有向图称为AOV网。",
+          "source": {
+            "id": "a8a85ed55db352705920",
+            "name": "算法与数据结构.pdf",
+            "page": 156
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "628dc9f5e2a93db457a4",
+          "name": "算法与数据结构.pdf",
+          "page": 156
+        },
+        {
+          "id": "1c64f89b9083fa754e5a",
+          "name": "算法与数据结构-图.pdf",
+          "page": 74
+        },
+        {
+          "id": "a49d28ff49a6b296958c",
+          "name": "算法与数据结构.pdf",
+          "page": 159
+        },
+        {
+          "id": "c3a54f350b80b98de6c6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 76
+        },
+        {
+          "id": "65e292b28d22b7791e18",
+          "name": "算法与数据结构.pdf",
+          "page": 157
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.035,
+      "total_s": 38.011
+    },
+    {
+      "id": "N17",
+      "type": "复合",
+      "question": "时间复杂度通常统计什么，空间复杂度通常统计什么？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "时间复杂度通常统计算法中基本操作重复执行的次数。 [f4b45b6596b12ab1a166]\n算法的空间复杂度是指执行算法过程中使用的额外存储空间的开销，不包括算法程序代码和处理的数据本身占用的空间部分。 [7e5e5315af07d34b0d58]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "时间复杂度通常统计算法中基本操作重复执行的次数。",
+          "quote": "算法中基本操作重复执行的次数是问题规模n的某个函数\n，其时间量度记作 T(n)=O(f(n))，称作算法的渐近时\n间复杂度(Asymptotic Time complexity)，简称时间复杂\n度。",
+          "source": {
+            "id": "f4b45b6596b12ab1a166",
+            "name": "算法与数据结构-绪论.pdf",
+            "page": 38
+          }
+        },
+        {
+          "text": "算法的空间复杂度是指执行算法过程中使用的额外存储空间的开销，不包括算法程序代码和处理的数据本身占用的空间部分。",
+          "quote": "算法的空间复杂度(SpaceComplexity)是指执行算法过程中使用的额外存储空间的\n开销，不包括算法程序代码和处理的数据本身占用的空间部分。",
+          "source": {
+            "id": "7e5e5315af07d34b0d58",
+            "name": "算法与数据结构.pdf",
+            "page": 21
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "4a9df53a6c77f9662b88",
+          "name": "算法与数据结构.pdf",
+          "page": 21
+        },
+        {
+          "id": "956d62963846befc7149",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 46
+        },
+        {
+          "id": "ed94fddef9d15939b2e9",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 38
+        },
+        {
+          "id": "4e4006158cf55db304de",
+          "name": "算法与数据结构.pdf",
+          "page": 20
+        },
+        {
+          "id": "4c3adb458b1e2def97f2",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 41
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          false,
+          true
+        ],
+        "semantic": [
+          false,
+          true
+        ],
+        "hybrid": [
+          false,
+          true
+        ],
+        "selected": [
+          true,
+          true
+        ]
+      },
+      "retrieval_s": 0.055,
+      "total_s": 52.501
+    },
+    {
+      "id": "N18",
+      "type": "复合",
+      "question": "顺序表中间插入元素和删除元素时，后面的元素分别向哪边移动？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "在顺序表中间插入元素时，后面的元素向后移动。 [5a4a503b20a4fa3e3cc1]\n在顺序表中间删除元素时，后面的元素向前移动。 [01e1c3650f4312af23e8]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "在顺序表中间插入元素时，后面的元素向后移动。",
+          "quote": "一般情况下，删除第i(1≤i≤n)个元素需要将第i+1~n个元素向前移动一个位置。",
+          "source": {
+            "id": "5a4a503b20a4fa3e3cc1",
+            "name": "算法与数据结构.pdf",
+            "page": 30
+          }
+        },
+        {
+          "text": "在顺序表中间删除元素时，后面的元素向前移动。",
+          "quote": "当删除顺序表的表尾元素时，无须移动元素，即所需移动元素的次数为0；而当删除\n顺序表的表头元素时，需将表中位于1~n一1位置上的元素都前移，即所需移动元素的次\n数为n—1。",
+          "source": {
+            "id": "01e1c3650f4312af23e8",
+            "name": "算法与数据结构.pdf",
+            "page": 31
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "61b3f144355ac70f9696",
+          "name": "算法与数据结构.pdf",
+          "page": 44
+        },
+        {
+          "id": "5e845f06002838665923",
+          "name": "算法与数据结构.pdf",
+          "page": 30
+        },
+        {
+          "id": "7e7c6fe8f2c7e4f58b2f",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 20
+        },
+        {
+          "id": "d77f8986d06848ca5994",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 21
+        },
+        {
+          "id": "ed338521ad7d3062a231",
+          "name": "算法与数据结构.pdf",
+          "page": 31
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          false,
+          false
+        ],
+        "semantic": [
+          false,
+          false
+        ],
+        "hybrid": [
+          false,
+          false
+        ],
+        "selected": [
+          false,
+          false
+        ]
+      },
+      "retrieval_s": 0.048,
+      "total_s": 48.81
+    },
+    {
+      "id": "N19",
+      "type": "复合",
+      "question": "循环队列的 front 和 rear 指针分别怎样循环前进一格？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "队头指针增1：front=(front+1)% QueueSize [7f0b557b34c2a47307ae]\n队尾指针增1: rear=(rear+1)% QueueSize [7f0b557b34c2a47307ae]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "队头指针增1：front=(front+1)% QueueSize",
+          "quote": "队头指针增1：front=(front+1)% QueueSize",
+          "source": {
+            "id": "7f0b557b34c2a47307ae",
+            "name": "算法与数据结构-队列.pdf",
+            "page": 10
+          }
+        },
+        {
+          "text": "队尾指针增1: rear=(rear+1)% QueueSize",
+          "quote": "队尾指针增1: rear=(rear+1)% QueueSize",
+          "source": {
+            "id": "7f0b557b34c2a47307ae",
+            "name": "算法与数据结构-队列.pdf",
+            "page": 10
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "60d9a016ec3ec2655185",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 10
+        },
+        {
+          "id": "048fccec69c943c75d0a",
+          "name": "算法与数据结构.pdf",
+          "page": 71
+        },
+        {
+          "id": "e6fdd09cd747ee711996",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 9
+        },
+        {
+          "id": "3515ec9f208cc4352656",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 13
+        },
+        {
+          "id": "3caa4ac0b39828d78830",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 12
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          false,
+          false
+        ],
+        "semantic": [
+          true,
+          true
+        ],
+        "hybrid": [
+          true,
+          true
+        ],
+        "selected": [
+          true,
+          true
+        ]
+      },
+      "retrieval_s": 0.05,
+      "total_s": 27.428
+    },
+    {
+      "id": "N20",
+      "type": "复合",
+      "question": "n 个顶点的无向完全图和有向完全图分别有多少条边或弧？",
+      "expected_status": "可回答",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "个顶点的无向完全图",
+        "有向完全图"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "42b57d5ccc77c4abca31",
+          "name": "算法与数据结构-图.pdf",
+          "page": 8
+        },
+        {
+          "id": "267504facf521b48d6af",
+          "name": "算法与数据结构.pdf",
+          "page": 135
+        },
+        {
+          "id": "3ac4bb22ce2a906eddc8",
+          "name": "算法与数据结构-图.pdf",
+          "page": 6
+        },
+        {
+          "id": "59b49625e20e48a351d3",
+          "name": "算法与数据结构-图.pdf",
+          "page": 7
+        },
+        {
+          "id": "80984a264712a05cecc8",
+          "name": "算法与数据结构-图.pdf",
+          "page": 4
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true,
+          true
+        ],
+        "semantic": [
+          true,
+          true
+        ],
+        "hybrid": [
+          true,
+          true
+        ],
+        "selected": [
+          true,
+          true
+        ]
+      },
+      "retrieval_s": 0.121,
+      "total_s": 0.235
+    },
+    {
+      "id": "N21",
+      "type": "复合",
+      "question": "分块查找中，块内和块间的关键字顺序分别有什么要求？",
+      "expected_status": "可回答",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "块内",
+        "块间的关键字顺序"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "960ac51b7c12b85f3fbf",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 28
+        },
+        {
+          "id": "b3f20f82021efcb60810",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 29
+        },
+        {
+          "id": "0efb282fd9de45f3edb8",
+          "name": "算法与数据结构.pdf",
+          "page": 175
+        },
+        {
+          "id": "a961ab1d9e48aae52ddf",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 30
+        },
+        {
+          "id": "6c5b9edf8ad1fd215a22",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 11
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true,
+          true
+        ],
+        "semantic": [
+          true,
+          true
+        ],
+        "hybrid": [
+          true,
+          true
+        ],
+        "selected": [
+          true,
+          true
+        ]
+      },
+      "retrieval_s": 0.085,
+      "total_s": 0.192
+    },
+    {
+      "id": "N22",
+      "type": "复合",
+      "question": "二叉排序树删除只有左孩子的结点或只有右孩子的结点时，分别怎样接回原树？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "如果只有左孩子，没有右孩子，那么只需要把要删除结点的左孩子链接到要删除结点的父亲节点，然后删除D结点就好了。 [9b48044ca62e8f7cb205]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "如果只有左孩子，没有右孩子，那么只需要把要删除结点的左孩子链接到要删除结点的父亲节点，然后删除D结点就好了。",
+          "quote": "如果只有左孩子，没有右孩子，\n那么只需要把要删除结点的左孩子链接到要删除结点的父亲节点\n，然后删除D结点就好了；",
+          "source": {
+            "id": "9b48044ca62e8f7cb205",
+            "name": "算法与数据结构-查找.pdf",
+            "page": 53
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "ab9bc08bd5c6e4e004f9",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 53
+        },
+        {
+          "id": "8d4ec7d006853ccc2753",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 54
+        },
+        {
+          "id": "d1800a8930f4cebc3e68",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 57
+        },
+        {
+          "id": "e9252a5c65e08494a771",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 68
+        },
+        {
+          "id": "0796722b7fec9db75b9c",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 65
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true,
+          true
+        ],
+        "semantic": [
+          true,
+          true
+        ],
+        "hybrid": [
+          true,
+          true
+        ],
+        "selected": [
+          true,
+          true
+        ]
+      },
+      "retrieval_s": 0.048,
+      "total_s": 17.002
+    },
+    {
+      "id": "N23",
+      "type": "易混淆",
+      "question": "顺序栈不用 top 指针或变量也能标记栈顶吗？",
+      "expected_status": "可回答",
+      "status": "error",
+      "mode": null,
+      "answer": null,
+      "error": "引文校验失败，程序未展示生成内容",
+      "missing": [],
+      "claims": [],
+      "selected": [
+        {
+          "id": "ca5719133cc81424bfa0",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 18
+        },
+        {
+          "id": "7486504a34c49639b9f7",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 5
+        },
+        {
+          "id": "34143c3e56dec8c8742c",
+          "name": "算法与数据结构.pdf",
+          "page": 50
+        },
+        {
+          "id": "21d92d122ffa9715cc0d",
+          "name": "算法与数据结构.pdf",
+          "page": 49
+        },
+        {
+          "id": "71f4cc6cbe61e36f9e16",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 32
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          false
+        ],
+        "hybrid": [
+          false
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.04,
+      "total_s": 62.447
+    },
+    {
+      "id": "N24",
+      "type": "易混淆",
+      "question": "拓扑排序输出了所有顶点，就说明图中有有向回路吗？",
+      "expected_status": "可回答",
+      "status": "partial",
+      "mode": "api",
+      "answer": "拓扑排序输出了所有顶点，这说明网中不存在有向回路 [000cf6d7856f48daa468]\n未能从资料确认：没有证据的要点",
+      "error": null,
+      "missing": [
+        "没有证据的要点"
+      ],
+      "claims": [
+        {
+          "text": "拓扑排序输出了所有顶点，这说明网中不存在有向回路",
+          "quote": "网中全部顶点都被输出，这说明网中不存在有向回路；",
+          "source": {
+            "id": "000cf6d7856f48daa468",
+            "name": "算法与数据结构-图.pdf",
+            "page": 76
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "c3a54f350b80b98de6c6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 76
+        },
+        {
+          "id": "2b2bab730932516b48ff",
+          "name": "算法与数据结构.pdf",
+          "page": 162
+        },
+        {
+          "id": "2a3f5d0d977baaf01cd9",
+          "name": "算法与数据结构-图.pdf",
+          "page": 75
+        },
+        {
+          "id": "1c64f89b9083fa754e5a",
+          "name": "算法与数据结构-图.pdf",
+          "page": 74
+        },
+        {
+          "id": "17f4420d39c9a70b4127",
+          "name": "算法与数据结构.pdf",
+          "page": 157
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.033,
+      "total_s": 34.816
+    },
+    {
+      "id": "N25",
+      "type": "易混淆",
+      "question": "平衡二叉树结点的平衡因子可以是 2 吗？",
+      "expected_status": "可回答",
+      "status": "answered",
+      "mode": "api",
+      "answer": "平衡二叉树上所有结点的平衡因子只能是-1、0、1，如果二叉树上一个结点的平衡因子的绝对值大于1，则该二叉树就不是平衡二叉树。 [d8817e1dcce135fa57d6]",
+      "error": null,
+      "missing": [],
+      "claims": [
+        {
+          "text": "平衡二叉树上所有结点的平衡因子只能是-1、0、1，如果二叉树上一个结点的平衡因子的绝对值大于1，则该二叉树就不是平衡二叉树。",
+          "quote": "平衡二叉树上所有结点的平衡因子只能是-1、0、1，如果二叉树上一个\n结点的平衡因子的绝对值大于1，则该二叉树就不是平衡二叉树。",
+          "source": {
+            "id": "d8817e1dcce135fa57d6",
+            "name": "算法与数据结构-查找.pdf",
+            "page": 71
+          }
+        }
+      ],
+      "selected": [
+        {
+          "id": "bd821157a96317a35c7e",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 71
+        },
+        {
+          "id": "c3df0fd12a18bd2eeb23",
+          "name": "算法与数据结构.pdf",
+          "page": 180
+        },
+        {
+          "id": "b9e6da22931158fc8193",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 73
+        },
+        {
+          "id": "a597bb4ba7bbca5ab102",
+          "name": "算法与数据结构.pdf",
+          "page": 189
+        },
+        {
+          "id": "2e83cf64d787e61c15a2",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 74
+        }
+      ],
+      "point_hits": {
+        "bm25": [
+          true
+        ],
+        "semantic": [
+          true
+        ],
+        "hybrid": [
+          true
+        ],
+        "selected": [
+          true
+        ]
+      },
+      "retrieval_s": 0.042,
+      "total_s": 41.27
+    },
+    {
+      "id": "N26",
+      "type": "无答案",
+      "question": "课程资料记录了 2026 年秋季期中考试的具体监考教师吗？",
+      "expected_status": "无答案",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "检索证据不足"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "bf37bf76b3349d6e2152",
+          "name": "算法与数据结构.pdf",
+          "page": 5
+        },
+        {
+          "id": "7adaf55b0d6e4bab274d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 81
+        },
+        {
+          "id": "31d1b884b47cc5bd128f",
+          "name": "算法与数据结构.pdf",
+          "page": 13
+        },
+        {
+          "id": "b215c701dda78d3474e1",
+          "name": "算法与数据结构.pdf",
+          "page": 4
+        },
+        {
+          "id": "9ee93bfbd8675f88733d",
+          "name": "算法与数据结构.pdf",
+          "page": 10
+        }
+      ],
+      "point_hits": {
+        "bm25": [],
+        "semantic": [],
+        "hybrid": [],
+        "selected": []
+      },
+      "retrieval_s": 0.066,
+      "total_s": 0.113
+    },
+    {
+      "id": "N27",
+      "type": "无答案",
+      "question": "当前用户手机的电池健康度是多少？",
+      "expected_status": "无答案",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "检索证据不足"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "5f34fb892802f80ef6c8",
+          "name": "算法与数据结构.pdf",
+          "page": 75
+        },
+        {
+          "id": "b80cbd403117d9677acf",
+          "name": "算法与数据结构.pdf",
+          "page": 161
+        },
+        {
+          "id": "360f9c6ecad24b81ff14",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 73
+        },
+        {
+          "id": "5cd89120312f916629a2",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 74
+        },
+        {
+          "id": "823bd07c2cd78aa2a70a",
+          "name": "算法与数据结构.pdf",
+          "page": 193
+        }
+      ],
+      "point_hits": {
+        "bm25": [],
+        "semantic": [],
+        "hybrid": [],
+        "selected": []
+      },
+      "retrieval_s": 0.081,
+      "total_s": 0.12
+    },
+    {
+      "id": "N28",
+      "type": "无答案",
+      "question": "这所学校明年的图书采购预算是多少？",
+      "expected_status": "无答案",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "检索证据不足"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "bf37bf76b3349d6e2152",
+          "name": "算法与数据结构.pdf",
+          "page": 5
+        },
+        {
+          "id": "8c0d6a85543c7b4c4aea",
+          "name": "算法与数据结构.pdf",
+          "page": 3
+        },
+        {
+          "id": "4f7b8d1469d6e0158017",
+          "name": "算法与数据结构-图.pdf",
+          "page": 28
+        },
+        {
+          "id": "26f14caa8ed979fb6eee",
+          "name": "算法与数据结构.pdf",
+          "page": 13
+        },
+        {
+          "id": "7adaf55b0d6e4bab274d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 81
+        }
+      ],
+      "point_hits": {
+        "bm25": [],
+        "semantic": [],
+        "hybrid": [],
+        "selected": []
+      },
+      "retrieval_s": 0.031,
+      "total_s": 0.057
+    },
+    {
+      "id": "N29",
+      "type": "无答案",
+      "question": "Qwen3-4B 模型的训练语料具体有多少条？",
+      "expected_status": "无答案",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "检索证据不足"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "1b664697e9cc2e9f0c1b",
+          "name": "算法与数据结构-图.pdf",
+          "page": 105
+        },
+        {
+          "id": "260a79ae3be60957e18b",
+          "name": "算法与数据结构-图.pdf",
+          "page": 55
+        },
+        {
+          "id": "4f7b8d1469d6e0158017",
+          "name": "算法与数据结构-图.pdf",
+          "page": 28
+        },
+        {
+          "id": "a97d47f8b79f30bf46e0",
+          "name": "算法与数据结构-图.pdf",
+          "page": 69
+        },
+        {
+          "id": "36a3b253e6d2b6a632ab",
+          "name": "算法与数据结构.pdf",
+          "page": 7
+        }
+      ],
+      "point_hits": {
+        "bm25": [],
+        "semantic": [],
+        "hybrid": [],
+        "selected": []
+      },
+      "retrieval_s": 0.031,
+      "total_s": 0.082
+    },
+    {
+      "id": "N30",
+      "type": "无答案",
+      "question": "课堂投票中有多少同学选择希尔排序为最喜欢算法？",
+      "expected_status": "无答案",
+      "status": "refused",
+      "mode": "refused",
+      "answer": "现有资料中未找到足够可靠的证据，暂不作答。",
+      "error": null,
+      "missing": [
+        "没有证据提及课堂投票或学生选择希尔排序的具体人数"
+      ],
+      "claims": [],
+      "selected": [
+        {
+          "id": "823bd07c2cd78aa2a70a",
+          "name": "算法与数据结构.pdf",
+          "page": 193
+        },
+        {
+          "id": "e26dc6b114ebd5af7e60",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 11
+        },
+        {
+          "id": "27841ccfe7e5045e3cad",
+          "name": "算法与数据结构.pdf",
+          "page": 194
+        },
+        {
+          "id": "fccc5d239a5c14372fe4",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 42
+        },
+        {
+          "id": "4facc97ef54f83718ac8",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 39
+        }
+      ],
+      "point_hits": {
+        "bm25": [],
+        "semantic": [],
+        "hybrid": [],
+        "selected": []
+      },
+      "retrieval_s": 0.081,
+      "total_s": 24.472
+    }
+  ]
+}

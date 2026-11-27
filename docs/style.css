@@ -1,0 +1,129 @@
+:root { font-family: Arial, "Microsoft YaHei", sans-serif; color: #262730; background: #fff; font-size: 15px; line-height: 1.65; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+a { color: #315d86; text-underline-offset: 3px; }
+button, textarea, input { font: inherit; color: inherit; }
+button { cursor: pointer; background: #fff; border: 1px solid #c8ccd1; border-radius: 4px; padding: 7px 15px; }
+button:hover { border-color: #747982; background: #f7f7f8; }
+button:disabled { opacity: .55; cursor: wait; }
+:focus-visible { outline: 2px solid #6888a6; outline-offset: 3px; }
+h1 { font-size: 28px; line-height: 1.4; margin: 0 0 20px; font-weight: 650; }
+h2 { font-size: 20px; margin: 26px 0 10px; }
+h3 { font-size: 15px; margin: 16px 0 8px; }
+p { margin: 8px 0; }
+.muted, .detail-note, .coverage { color: #72757c; font-size: 13px; }
+.app-layout { max-width: 1280px; min-height: 100vh; margin: auto; display: grid; grid-template-columns: 230px minmax(0, 1fr); }
+.library { background: #f7f7f8; border-right: 1px solid #e5e6e8; padding: 30px 22px; }
+.library h2 { margin: 0 0 6px; font-size: 18px; }
+.library > p { font-size: 13px; color: #777b82; margin-bottom: 22px; }
+.library details { font-size: 14px; }
+.document-folder { margin-bottom: 30px; }
+.upload-panel { margin: 18px 0 22px; padding-bottom: 18px; border-bottom: 1px solid #e1e3e6; }
+.upload-panel summary { font-weight: 600; }
+.upload-panel form { margin-top: 10px; }
+.upload-panel label { font-size: 12px; color: #676c74; line-height: 1.5; }
+.upload-panel input { width: 100%; font-size: 12px; padding: 7px; background: #fff; }
+.upload-panel button { width: 100%; margin-top: 9px; }
+.upload-panel p { font-size: 12px; overflow-wrap: anywhere; }
+.library ul { margin: 10px 0; padding: 0; list-style: none; }
+.library li { padding: 5px 0; display: flex; align-items: center; gap: 6px; }
+.library li a { color: #454951; text-decoration: none; min-width: 0; overflow-wrap: anywhere; }
+.library li a:hover { text-decoration: underline; }
+.remove-document { margin-left: auto; padding: 2px 5px; font-size: 12px; flex: none; }
+.library .help p { font-size: 12px; color: #74777d; }
+.question-workspace { min-width: 0; padding: 34px 48px 64px; }
+.workspace-header { display: flex; gap: 12px 24px; align-items: center; justify-content: space-between; margin: 0 0 23px; padding-bottom: 14px; border-bottom: 1px solid #dedfe2; }
+.workspace-header h1 { margin: 0; }
+.records-link { color: #555d67; font-size: 13px; flex: none; }
+#search-form textarea { min-height: 74px; }
+nav { display: flex; gap: 25px; border-bottom: 1px solid #dedfe2; margin-bottom: 25px; }
+nav a { text-decoration: none; color: #73767d; padding: 8px 0 10px; }
+nav a[aria-current] { color: #22252b; border-bottom: 2px solid #484b51; }
+label { display: block; margin: 0 0 7px; }
+textarea, input { width: 100%; background: #fff; border: 1px solid #c9cdd2; border-radius: 4px; padding: 11px 12px; }
+textarea { display: block; resize: vertical; min-height: 90px; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+#ask-button { background: #36393f; color: #fff; border-color: #36393f; }
+#ask-button:hover { background: #22252b; }
+#search-status { font-size: 13px; color: #74777e; }
+#answer-section { margin-top: 26px; }
+#answer-section h2 { margin-bottom: 4px; }
+#answer-status:empty { display: none; }
+#answer-text { font-size: 16px; line-height: 1.9; }
+.citation { font-size: 13px; white-space: nowrap; margin-left: 4px; }
+.section-heading { display: flex; gap: 12px; align-items: baseline; margin: 26px 0 10px; }
+.section-heading h2 { margin: 0; }
+.source-row { border: 1px solid #dfe1e4; border-radius: 6px; margin: 8px 0; scroll-margin-top: 16px; }
+summary { cursor: pointer; }
+.source-row > summary { position: relative; display: block; padding: 12px 34px 12px 14px; overflow-wrap: anywhere; }
+.source-row > summary::-webkit-details-marker { display: none; }
+.source-row > summary::after { content: ''; position: absolute; top: 19px; right: 16px; width: 7px; height: 7px; border-right: 1.5px solid #646d77; border-bottom: 1.5px solid #646d77; transform: rotate(45deg); }
+.source-row[open] > summary::after { transform: rotate(225deg); top: 22px; }
+.source-row > summary:hover { background: #f7f8fa; }
+.source-row:target { border-color: #6888a6; }
+.source-row[open] > summary { border-bottom: 1px solid #eceef0; }
+.source-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; font-size: 13px; }
+.source-number { color: #315d86; }
+.source-name { font-weight: 650; }
+.source-location { color: #5d6670; }
+.source-preview { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: 4px; color: #4c5560; font-size: 14px; line-height: 1.6; }
+.source-row[open] > summary .source-preview { display: none; }
+.source-body { padding: 3px 14px 12px; }
+.source-text { margin: 10px 0; white-space: pre-wrap; line-height: 1.7; overflow-wrap: anywhere; font-size: 14px; }
+.source-context { font-size: 13px; }
+.source-context .source-text { max-height: 280px; overflow: auto; }
+.source-footer { display: flex; flex-wrap: wrap; gap: 5px 14px; align-items: baseline; margin-top: 12px; font-size: 13px; }
+.source-metadata { color: #5d6670; }
+.source-metadata p { overflow-wrap: anywhere; font-size: 12px; }
+blockquote { margin: 10px 0; padding-left: 12px; border-left: 2px solid #9caebb; color: #39434c; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; }
+#retrieval-details, #prompt-section { border-top: 1px solid #e1e3e6; margin-top: 22px; padding-top: 14px; font-size: 14px; }
+pre { font-size: 13px; white-space: pre-wrap; overflow-wrap: anywhere; background: #f7f7f8; padding: 12px; line-height: 1.65; }
+/* Frozen test records use the same typography and ordinary list/detail layout. */
+.wrap { max-width: 1150px; margin: auto; padding: 0 28px; }
+.brand { display: none; }
+.topbar-inner { padding-top: 12px; }
+.topbar nav { margin-bottom: 0; }
+.records-heading { padding-top: 28px; margin-bottom: 24px; }
+.records-heading .lead { font-size: 14px; color: #74777e; max-width: 800px; }
+.eyebrow { display: none; }
+.record-count { font-size: 13px; color: #777b82; }
+.record-layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 30px; }
+.record-sidebar { border-right: 1px solid #e2e4e7; padding-right: 20px; }
+.record-list { max-height: 620px; overflow: auto; }
+.filters { display: flex; gap: 5px; flex-wrap: wrap; margin: 12px 0; }
+.filters button { font-size: 12px; padding: 4px 8px; }
+.filters button[aria-pressed="true"] { background: #eceef0; }
+.record-item { display: block; text-align: left; border: 0; border-bottom: 1px solid #e4e6e8; width: 100%; padding: 12px 5px; border-radius: 0; }
+.record-item[aria-current="true"] { background: #f2f3f5; }
+.record-item-meta { display: block; font-size: 12px; color: #777b82; }
+.record-item strong { font-size: 14px; font-weight: normal; }
+.detail-top, .detail-metrics { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: #7a7e85; }
+.detail-question { margin-top: 12px; }
+.detail-section { border-top: 1px solid #e3e5e8; padding-top: 12px; margin-top: 24px; }
+.source-list { padding-left: 20px; }
+.source-list li { margin: 12px 0; font-size: 14px; }
+.source-list small, .claim small { display: block; color: #80848b; font-size: 12px; overflow-wrap: anywhere; }
+.output { white-space: pre-wrap; }
+.caution { color: #8a5032; }
+.method-note { margin: 32px 0; border-top: 1px solid #ddd; padding-top: 12px; font-size: 14px; }
+footer { margin-top: 35px; border-top: 1px solid #e2e4e7; padding: 14px 0; font-size: 12px; color: #80848b; }
+@media(max-width: 760px) {
+  .app-layout { grid-template-columns: 1fr; }
+  .library { padding: 14px 20px; border-right: 0; border-bottom: 1px solid #ddd; }
+  .library h2 { font-size: 15px; display: inline; margin-right: 12px; }
+  .library > p { display: inline; }
+  .library .upload-panel { margin: 7px 0 0; padding: 0; border: 0; }
+  .library .document-folder { margin: 10px 0 0; }
+  .library ul { columns: 2; }
+  .library li { font-size: 13px; padding: 2px 0; }
+  .library .help { margin-top: 6px; }
+  .question-workspace { padding: 24px 20px 40px; }
+  h1 { font-size: 25px; }
+  .form-actions { gap: 8px; }
+  #search-status { flex-basis: 100%; }
+  .record-layout { grid-template-columns: 1fr; }
+  .record-sidebar { border-right: 0; padding-right: 0; }
+  .record-list { max-height: 230px; }
+  .wrap { padding-left: 20px; padding-right: 20px; }
+}

@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="冻结 30 题的真实本机 RAG 与 Qwen 运行记录"><title>本地测试记录 · 可溯源 RAG 问答 Agent</title><link rel="stylesheet" href="./style.css"><script type="module" src="./local-test.js"></script></head>
+<body>
+  <header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="./index.html">RAG <span>/</span> 课程设计</a><nav aria-label="项目页面"><a href="./index.html">课程资料问答</a><a href="./local-test.html" aria-current="page">本地测试记录</a></nav></div></header>
+  <main class="wrap"><section class="records-heading"><p class="eyebrow">2026.11.25 / 冻结新题首次运行</p><h1>本地测试记录</h1><p class="lead">30 道题的原始运行结果，包含成功、拒答、部分回答和引文校验失败。选择一道题，可查看检索位置、Qwen 回答与原句。这里是记录回放；输入搜索只查找已有题目，不会生成新答案。</p><div class="record-count" id="record-count">正在读取记录…</div></section>
+    <div class="record-layout"><aside class="record-sidebar" aria-label="题目列表"><label for="record-search">查找已有问题</label><input id="record-search" type="search" placeholder="输入题号或题目关键词"><div class="filters" aria-label="筛选状态"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="answered">已回答</button><button type="button" data-filter="partial">部分</button><button type="button" data-filter="refused">拒答</button><button type="button" data-filter="error">出错</button></div><div id="record-list" class="record-list" aria-live="polite"></div></aside><article class="record-detail" id="record-detail" aria-live="polite"><p>正在读取运行记录…</p></article></div>
+    <section class="method-note"><h2>如何现场提出新问题？</h2><p>克隆仓库，按 README 建立索引并运行 serve.py，打开同一首页，输入任意问题即可运行完整的 BM25 + BGE + RRF + Qwen 流程。本页使用冻结结果，不把相似旧题的回答冒充为新问题的结果。</p><a id="run-link" class="text-link" href="../README.md">查看本机运行步骤 ↗</a></section>
+  </main><footer><div class="wrap">引用原句仅通过程序的字符匹配；语义是否成立仍需人工核对 PDF 原页。</div></footer>
+</body></html>

@@ -1,0 +1,1618 @@
+{
+  "summary": {
+    "questions": 40,
+    "answerable": 31,
+    "strict_gold_passages": 34,
+    "strict_recall": {
+      "bm25": 0.7353,
+      "semantic": 0.6471,
+      "hybrid": 0.7647,
+      "selected": 0.8235
+    },
+    "complete_question_coverage": 0.8065,
+    "p50_ms": 39.5,
+    "p95_ms": 78.2
+  },
+  "questions": [
+    {
+      "id": "T01",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 0,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 13228.5,
+      "selected": [
+        {
+          "id": "6124f2373915568d5134",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 26
+        },
+        {
+          "id": "4215f7fa4e5c46c19f10",
+          "name": "算法与数据结构.pdf",
+          "page": 28
+        },
+        {
+          "id": "0e821d744776cf21922d",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 18
+        },
+        {
+          "id": "f6e0d3b8c2479ad1fe9e",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 23
+        },
+        {
+          "id": "69f05e50ff6d0af9435c",
+          "name": "算法与数据结构.pdf",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 55.0,
+      "selected": [
+        {
+          "id": "9a32dc56a93dcb88dfab",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 13
+        },
+        {
+          "id": "9736f898ea30d7eee927",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 16
+        },
+        {
+          "id": "7c9ad4af1189a582b4a1",
+          "name": "算法与数据结构.pdf",
+          "page": 26
+        },
+        {
+          "id": "7908a4e2dc022d974d4a",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 22
+        },
+        {
+          "id": "98ec3002807a8ada777b",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 0,
+        "semantic": 1,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 26.5,
+      "selected": [
+        {
+          "id": "27532eb5da0c7363db43",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 6
+        },
+        {
+          "id": "7486504a34c49639b9f7",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 5
+        },
+        {
+          "id": "34143c3e56dec8c8742c",
+          "name": "算法与数据结构.pdf",
+          "page": 50
+        },
+        {
+          "id": "01a70351e021ac117f78",
+          "name": "算法与数据结构.pdf",
+          "page": 48
+        },
+        {
+          "id": "f1ad5ab02814680b05cf",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 29.6,
+      "selected": [
+        {
+          "id": "ca5719133cc81424bfa0",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 18
+        },
+        {
+          "id": "71f4cc6cbe61e36f9e16",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 32
+        },
+        {
+          "id": "0b903c4f4f1c44bb098c",
+          "name": "算法与数据结构.pdf",
+          "page": 59
+        },
+        {
+          "id": "be9c0fd5ffbf76c8fd99",
+          "name": "算法与数据结构.pdf",
+          "page": 53
+        },
+        {
+          "id": "34bef3a765fa1d3ea3a5",
+          "name": "算法与数据结构.pdf",
+          "page": 33
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 28.0,
+      "selected": [
+        {
+          "id": "59ac02d305400c119a70",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 28
+        },
+        {
+          "id": "2ded56c995ca95ca1982",
+          "name": "算法与数据结构.pdf",
+          "page": 59
+        },
+        {
+          "id": "cd3ac22c9253cf13b970",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 14
+        },
+        {
+          "id": "afca1c196f12e601c141",
+          "name": "算法与数据结构.pdf",
+          "page": 47
+        },
+        {
+          "id": "6ec8aef531c29cc52970",
+          "name": "算法与数据结构.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 23.3,
+      "selected": [
+        {
+          "id": "daeae86f7c0b45934cb6",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 8
+        },
+        {
+          "id": "404f1b67685e7f98dc1f",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 32
+        },
+        {
+          "id": "24150d4d79ef07ca0d4c",
+          "name": "算法与数据结构.pdf",
+          "page": 63
+        },
+        {
+          "id": "3fe9cdca67a8456fb8f7",
+          "name": "算法与数据结构.pdf",
+          "page": 71
+        },
+        {
+          "id": "2a1b1855d3ecc92361d4",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 39.1,
+      "selected": [
+        {
+          "id": "5db5a0622194f51c9d8c",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 22
+        },
+        {
+          "id": "a2a175525b2b11e7b631",
+          "name": "算法与数据结构.pdf",
+          "page": 71
+        },
+        {
+          "id": "90a2143248a69b9471b2",
+          "name": "算法与数据结构.pdf",
+          "page": 66
+        },
+        {
+          "id": "404f1b67685e7f98dc1f",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 32
+        },
+        {
+          "id": "22c8fdf8ed041dabfc63",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 19.8,
+      "selected": [
+        {
+          "id": "e64cc86099cfc7fdca2c",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 6
+        },
+        {
+          "id": "af34fa256d4754e77695",
+          "name": "算法与数据结构.pdf",
+          "page": 99
+        },
+        {
+          "id": "a79391e670c3a0d62dfc",
+          "name": "算法与数据结构.pdf",
+          "page": 96
+        },
+        {
+          "id": "23a9b2aefc0456d30036",
+          "name": "算法与数据结构.pdf",
+          "page": 103
+        },
+        {
+          "id": "4caaa2af448761e354fa",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 26.0,
+      "selected": [
+        {
+          "id": "1935c38b0a252e7543e4",
+          "name": "算法与数据结构.pdf",
+          "page": 126
+        },
+        {
+          "id": "041a602f5d5f8a367780",
+          "name": "算法与数据结构.pdf",
+          "page": 177
+        },
+        {
+          "id": "d1f8d389fb5d856c6f0a",
+          "name": "算法与数据结构.pdf",
+          "page": 125
+        },
+        {
+          "id": "60d3aeb0275e98c20bdb",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 59
+        },
+        {
+          "id": "ecca693dfbb92fbc1de7",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 43.8,
+      "selected": [
+        {
+          "id": "963d486f0102c73c556f",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 17
+        },
+        {
+          "id": "fc602e67b93c6d03b4a8",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 16
+        },
+        {
+          "id": "1fd94ab584160d19e23f",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 21
+        },
+        {
+          "id": "ec4396de1f75c09da3e5",
+          "name": "算法与数据结构.pdf",
+          "page": 104
+        },
+        {
+          "id": "bdbf91d2c1139ecabe96",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 55.1,
+      "selected": [
+        {
+          "id": "8a15d94f085d45871559",
+          "name": "算法与数据结构.pdf",
+          "page": 109
+        },
+        {
+          "id": "2d9fc558ede256cfae71",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 33
+        },
+        {
+          "id": "0a39a547347dbe3afd7a",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 37
+        },
+        {
+          "id": "95e22490296a140cd9d2",
+          "name": "算法与数据结构.pdf",
+          "page": 113
+        },
+        {
+          "id": "170cef47db3457bff2ba",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 1
+      },
+      "elapsed_ms": 50.5,
+      "selected": [
+        {
+          "id": "2ccaa5cc2b4ddfed1574",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22
+        },
+        {
+          "id": "cde4701306c4eab1d4e4",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23
+        },
+        {
+          "id": "bc5536b4b00d845bf70f",
+          "name": "算法与数据结构.pdf",
+          "page": 137
+        },
+        {
+          "id": "07e9c68c8978b01bc407",
+          "name": "算法与数据结构-图.pdf",
+          "page": 24
+        },
+        {
+          "id": "d5f4af567afe0718698b",
+          "name": "算法与数据结构-图.pdf",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 1
+      },
+      "elapsed_ms": 32.8,
+      "selected": [
+        {
+          "id": "79925a0a295f01b6bcae",
+          "name": "算法与数据结构.pdf",
+          "page": 141
+        },
+        {
+          "id": "9972384dbb95e689b9b7",
+          "name": "算法与数据结构-图.pdf",
+          "page": 34
+        },
+        {
+          "id": "88a3b24a520ac1e82436",
+          "name": "算法与数据结构-图.pdf",
+          "page": 29
+        },
+        {
+          "id": "c46ee9545693f2236f28",
+          "name": "算法与数据结构.pdf",
+          "page": 139
+        },
+        {
+          "id": "b06549016033f645d71e",
+          "name": "算法与数据结构-图.pdf",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 77.9,
+      "selected": [
+        {
+          "id": "7307db95b80067859c94",
+          "name": "算法与数据结构-图.pdf",
+          "page": 66
+        },
+        {
+          "id": "e8928d57c4191719e265",
+          "name": "算法与数据结构-图.pdf",
+          "page": 56
+        },
+        {
+          "id": "0ddc32d80d16b5084f83",
+          "name": "算法与数据结构-图.pdf",
+          "page": 97
+        },
+        {
+          "id": "190cab6df3fc2b95c89e",
+          "name": "算法与数据结构-图.pdf",
+          "page": 63
+        },
+        {
+          "id": "73c42482422a4f5cc6dc",
+          "name": "算法与数据结构-图.pdf",
+          "page": 57
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 21.9,
+      "selected": [
+        {
+          "id": "bd821157a96317a35c7e",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 71
+        },
+        {
+          "id": "c3df0fd12a18bd2eeb23",
+          "name": "算法与数据结构.pdf",
+          "page": 180
+        },
+        {
+          "id": "b9e6da22931158fc8193",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 73
+        },
+        {
+          "id": "a597bb4ba7bbca5ab102",
+          "name": "算法与数据结构.pdf",
+          "page": 189
+        },
+        {
+          "id": "2e83cf64d787e61c15a2",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 74
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 26.5,
+      "selected": [
+        {
+          "id": "7f85df33901c4cb03e8b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 45
+        },
+        {
+          "id": "ebc043b29aa50d683704",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 56
+        },
+        {
+          "id": "b86e90e7a2b43cc734ec",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 55
+        },
+        {
+          "id": "d411818218b3a37b2e09",
+          "name": "算法与数据结构.pdf",
+          "page": 196
+        },
+        {
+          "id": "63fb2ce64db59ce6cb86",
+          "name": "算法与数据结构.pdf",
+          "page": 192
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 23.5,
+      "selected": [
+        {
+          "id": "7b6fb80bfcd3081b81c5",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 64
+        },
+        {
+          "id": "97abd80e35649a256c43",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 65
+        },
+        {
+          "id": "078905226672fb197c25",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 76
+        },
+        {
+          "id": "1b1cd6913814441dfd70",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 67
+        },
+        {
+          "id": "72c375485415be9f6afd",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 69
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 43.1,
+      "selected": [
+        {
+          "id": "03c5b16340c1749797cf",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 93
+        },
+        {
+          "id": "95d69f02ce82928be0af",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 102
+        },
+        {
+          "id": "e7b15a2d3b07fe544740",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 103
+        },
+        {
+          "id": "e26dc6b114ebd5af7e60",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 11
+        },
+        {
+          "id": "e7e3ba8d3be16efdb446",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 25.7,
+      "selected": [
+        {
+          "id": "6a94d7f9b192a9f41496",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 78
+        },
+        {
+          "id": "d8f1e8066249491c3ee9",
+          "name": "算法与数据结构.pdf",
+          "page": 98
+        },
+        {
+          "id": "0934db471e91dbda0bad",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 59
+        },
+        {
+          "id": "12bed2cb64bc260a6eb5",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 8
+        },
+        {
+          "id": "0ee079cda9a721ae42f7",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 56
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "type": "直接查找",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 17.4,
+      "selected": [
+        {
+          "id": "6970d07eb8b399f0854c",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 33
+        },
+        {
+          "id": "112e0317b38c8e6c375d",
+          "name": "算法与数据结构.pdf",
+          "page": 18
+        },
+        {
+          "id": "fe0f5b7bcef90a76fde1",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 37
+        },
+        {
+          "id": "2ded56c995ca95ca1982",
+          "name": "算法与数据结构.pdf",
+          "page": 59
+        },
+        {
+          "id": "bec57c4dc88de6e5938f",
+          "name": "算法与数据结构.pdf",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "type": "同义改写",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 56.2,
+      "selected": [
+        {
+          "id": "048fccec69c943c75d0a",
+          "name": "算法与数据结构.pdf",
+          "page": 71
+        },
+        {
+          "id": "e6fdd09cd747ee711996",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 9
+        },
+        {
+          "id": "567985af68f36c19ae63",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 4
+        },
+        {
+          "id": "24150d4d79ef07ca0d4c",
+          "name": "算法与数据结构.pdf",
+          "page": 63
+        },
+        {
+          "id": "a8800e178cb349206664",
+          "name": "算法与数据结构.pdf",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "type": "同义改写",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 55.7,
+      "selected": [
+        {
+          "id": "e64cc86099cfc7fdca2c",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 6
+        },
+        {
+          "id": "1935c38b0a252e7543e4",
+          "name": "算法与数据结构.pdf",
+          "page": 126
+        },
+        {
+          "id": "a79391e670c3a0d62dfc",
+          "name": "算法与数据结构.pdf",
+          "page": 96
+        },
+        {
+          "id": "041a602f5d5f8a367780",
+          "name": "算法与数据结构.pdf",
+          "page": 177
+        },
+        {
+          "id": "ecca693dfbb92fbc1de7",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "type": "同义改写",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 43.7,
+      "selected": [
+        {
+          "id": "7f85df33901c4cb03e8b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 45
+        },
+        {
+          "id": "7133605c50e080a7ef27",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 58
+        },
+        {
+          "id": "2bca6d6303034e688e25",
+          "name": "算法与数据结构.pdf",
+          "page": 195
+        },
+        {
+          "id": "a08b2408d684e566f6d2",
+          "name": "算法与数据结构.pdf",
+          "page": 193
+        },
+        {
+          "id": "63fb2ce64db59ce6cb86",
+          "name": "算法与数据结构.pdf",
+          "page": 192
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "type": "同义改写",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 0,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 26.7,
+      "selected": [
+        {
+          "id": "2ccaa5cc2b4ddfed1574",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22
+        },
+        {
+          "id": "cde4701306c4eab1d4e4",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23
+        },
+        {
+          "id": "d5f4af567afe0718698b",
+          "name": "算法与数据结构-图.pdf",
+          "page": 21
+        },
+        {
+          "id": "bc5536b4b00d845bf70f",
+          "name": "算法与数据结构.pdf",
+          "page": 137
+        },
+        {
+          "id": "07e9c68c8978b01bc407",
+          "name": "算法与数据结构-图.pdf",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "type": "同义改写",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 29.2,
+      "selected": [
+        {
+          "id": "59ac02d305400c119a70",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 28
+        },
+        {
+          "id": "0fb6ccc822627b551d45",
+          "name": "算法与数据结构.pdf",
+          "page": 109
+        },
+        {
+          "id": "337170f63743d2f5b59b",
+          "name": "算法与数据结构.pdf",
+          "page": 56
+        },
+        {
+          "id": "cff2ecc6bdb34b53bfb5",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 3
+        },
+        {
+          "id": "3f5981469f3c1aa9ec3e",
+          "name": "算法与数据结构.pdf",
+          "page": 108
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "type": "跨段落",
+      "status": "可回答",
+      "gold_count": 2,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 2,
+        "selected": 1
+      },
+      "elapsed_ms": 78.2,
+      "selected": [
+        {
+          "id": "7486504a34c49639b9f7",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 5
+        },
+        {
+          "id": "ca5719133cc81424bfa0",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 18
+        },
+        {
+          "id": "71f4cc6cbe61e36f9e16",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 32
+        },
+        {
+          "id": "0b903c4f4f1c44bb098c",
+          "name": "算法与数据结构.pdf",
+          "page": 59
+        },
+        {
+          "id": "3bd3d94e427d837e2b8e",
+          "name": "算法与数据结构.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "T27",
+      "type": "跨段落",
+      "status": "可回答",
+      "gold_count": 2,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 102.5,
+      "selected": [
+        {
+          "id": "cde4701306c4eab1d4e4",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23
+        },
+        {
+          "id": "88a3b24a520ac1e82436",
+          "name": "算法与数据结构-图.pdf",
+          "page": 29
+        },
+        {
+          "id": "2ccaa5cc2b4ddfed1574",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22
+        },
+        {
+          "id": "bc5536b4b00d845bf70f",
+          "name": "算法与数据结构.pdf",
+          "page": 137
+        },
+        {
+          "id": "07e9c68c8978b01bc407",
+          "name": "算法与数据结构-图.pdf",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "type": "跨段落",
+      "status": "可回答",
+      "gold_count": 2,
+      "found": {
+        "bm25": 1,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 1
+      },
+      "elapsed_ms": 60.5,
+      "selected": [
+        {
+          "id": "404f1b67685e7f98dc1f",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 32
+        },
+        {
+          "id": "66b2d9b1541f500bc828",
+          "name": "算法与数据结构.pdf",
+          "page": 71
+        },
+        {
+          "id": "e6fdd09cd747ee711996",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 9
+        },
+        {
+          "id": "3caa4ac0b39828d78830",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 12
+        },
+        {
+          "id": "24150d4d79ef07ca0d4c",
+          "name": "算法与数据结构.pdf",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "id": "T29",
+      "type": "易混淆",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 43.6,
+      "selected": [
+        {
+          "id": "bd821157a96317a35c7e",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 71
+        },
+        {
+          "id": "c3df0fd12a18bd2eeb23",
+          "name": "算法与数据结构.pdf",
+          "page": 180
+        },
+        {
+          "id": "5e49672a4a7e1fd83468",
+          "name": "算法与数据结构.pdf",
+          "page": 104
+        },
+        {
+          "id": "963d486f0102c73c556f",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 17
+        },
+        {
+          "id": "fc602e67b93c6d03b4a8",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "T30",
+      "type": "易混淆",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 27.4,
+      "selected": [
+        {
+          "id": "6a94d7f9b192a9f41496",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 78
+        },
+        {
+          "id": "6ca6415bdc6c131458db",
+          "name": "算法与数据结构.pdf",
+          "page": 100
+        },
+        {
+          "id": "0934db471e91dbda0bad",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 59
+        },
+        {
+          "id": "ab9bc08bd5c6e4e004f9",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 53
+        },
+        {
+          "id": "0ee079cda9a721ae42f7",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 56
+        }
+      ]
+    },
+    {
+      "id": "T31",
+      "type": "易混淆",
+      "status": "可回答",
+      "gold_count": 1,
+      "found": {
+        "bm25": 1,
+        "semantic": 0,
+        "hybrid": 1,
+        "selected": 1
+      },
+      "elapsed_ms": 45.9,
+      "selected": [
+        {
+          "id": "bd5d5f850200779ba552",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 33
+        },
+        {
+          "id": "2961aae4ce6bec1d0038",
+          "name": "算法与数据结构.pdf",
+          "page": 177
+        },
+        {
+          "id": "269eb352dff70e62b3fe",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 35
+        },
+        {
+          "id": "1a6486e1bf10333eeb20",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 44
+        },
+        {
+          "id": "1dff51596aaa5da19acb",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "id": "T32",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 53.7,
+      "selected": [
+        {
+          "id": "2e5d6a36b42b03caa822",
+          "name": "算法与数据结构-图.pdf",
+          "page": 73
+        },
+        {
+          "id": "04c0dc45d38e22a7a713",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3
+        },
+        {
+          "id": "6aa67be0dafb9b7b90a0",
+          "name": "算法与数据结构.pdf",
+          "page": 174
+        },
+        {
+          "id": "d2f5a5775adf81eeb145",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 17
+        },
+        {
+          "id": "c41135ca18a4743a47be",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "T33",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 49.6,
+      "selected": [
+        {
+          "id": "26f14caa8ed979fb6eee",
+          "name": "算法与数据结构.pdf",
+          "page": 13
+        },
+        {
+          "id": "c0784f68c2d44d7c9a9b",
+          "name": "算法与数据结构.pdf",
+          "page": 25
+        },
+        {
+          "id": "ed2d569ae21954b1d4f9",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 12
+        },
+        {
+          "id": "ed633ef51c114713f2f6",
+          "name": "算法与数据结构.pdf",
+          "page": 3
+        },
+        {
+          "id": "04c0dc45d38e22a7a713",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "T34",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 29.5,
+      "selected": [
+        {
+          "id": "5a9c097ae684817cb696",
+          "name": "算法与数据结构.pdf",
+          "page": 3
+        },
+        {
+          "id": "bf37bf76b3349d6e2152",
+          "name": "算法与数据结构.pdf",
+          "page": 5
+        },
+        {
+          "id": "2e5d6a36b42b03caa822",
+          "name": "算法与数据结构-图.pdf",
+          "page": 73
+        },
+        {
+          "id": "7b2ce77c82f690d92208",
+          "name": "算法与数据结构.pdf",
+          "page": 161
+        },
+        {
+          "id": "951201352e118d51aae1",
+          "name": "算法与数据结构.pdf",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "T35",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 21.3,
+      "selected": [
+        {
+          "id": "5a9c097ae684817cb696",
+          "name": "算法与数据结构.pdf",
+          "page": 3
+        },
+        {
+          "id": "bf37bf76b3349d6e2152",
+          "name": "算法与数据结构.pdf",
+          "page": 5
+        },
+        {
+          "id": "ed2d569ae21954b1d4f9",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 12
+        },
+        {
+          "id": "6d86708bccbb2009afa5",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 14
+        },
+        {
+          "id": "15617bbc42c67e78b701",
+          "name": "算法与数据结构.pdf",
+          "page": 211
+        }
+      ]
+    },
+    {
+      "id": "T36",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 21.7,
+      "selected": [
+        {
+          "id": "c3a54f350b80b98de6c6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 76
+        },
+        {
+          "id": "c8cdfd8711565e1e4c36",
+          "name": "算法与数据结构.pdf",
+          "page": 89
+        },
+        {
+          "id": "9629701de932e11083a4",
+          "name": "算法与数据结构.pdf",
+          "page": 90
+        },
+        {
+          "id": "142f1ff74384ed8376e6",
+          "name": "算法与数据结构.pdf",
+          "page": 185
+        },
+        {
+          "id": "7908a4e2dc022d974d4a",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "id": "T37",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 20.6,
+      "selected": [
+        {
+          "id": "260a79ae3be60957e18b",
+          "name": "算法与数据结构-图.pdf",
+          "page": 55
+        },
+        {
+          "id": "e4f10a53aad355a168da",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 26
+        },
+        {
+          "id": "761ad74c0fb1aaf64fe2",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 75
+        },
+        {
+          "id": "0b7f3c11a6bcd129241a",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 121
+        },
+        {
+          "id": "9a135b082cc1132b0ea9",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "id": "T38",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 46.2,
+      "selected": [
+        {
+          "id": "0be5806f01f0bc21a170",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 15
+        },
+        {
+          "id": "8dbe3d67fe5dd3133eb5",
+          "name": "算法与数据结构.pdf",
+          "page": 156
+        },
+        {
+          "id": "04c0dc45d38e22a7a713",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3
+        },
+        {
+          "id": "6aa67be0dafb9b7b90a0",
+          "name": "算法与数据结构.pdf",
+          "page": 174
+        },
+        {
+          "id": "6d86708bccbb2009afa5",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "T39",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 46.5,
+      "selected": [
+        {
+          "id": "2e5d6a36b42b03caa822",
+          "name": "算法与数据结构-图.pdf",
+          "page": 73
+        },
+        {
+          "id": "31d1b884b47cc5bd128f",
+          "name": "算法与数据结构.pdf",
+          "page": 13
+        },
+        {
+          "id": "04c0dc45d38e22a7a713",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3
+        },
+        {
+          "id": "e7e3ba8d3be16efdb446",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 104
+        },
+        {
+          "id": "96821fbd61cc03b87564",
+          "name": "算法与数据结构-图.pdf",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "id": "T40",
+      "type": "无答案",
+      "status": "无答案",
+      "gold_count": 0,
+      "found": {
+        "bm25": 0,
+        "semantic": 0,
+        "hybrid": 0,
+        "selected": 0
+      },
+      "elapsed_ms": 40.0,
+      "selected": [
+        {
+          "id": "ed633ef51c114713f2f6",
+          "name": "算法与数据结构.pdf",
+          "page": 3
+        },
+        {
+          "id": "bf37bf76b3349d6e2152",
+          "name": "算法与数据结构.pdf",
+          "page": 5
+        },
+        {
+          "id": "93b0cd24c36e07b6c9cb",
+          "name": "算法与数据结构.pdf",
+          "page": 212
+        },
+        {
+          "id": "8dc88ec6be10771ef3cc",
+          "name": "算法与数据结构.pdf",
+          "page": 4
+        },
+        {
+          "id": "fc968cb4aa2699edf6ef",
+          "name": "算法与数据结构-图.pdf",
+          "page": 80
+        }
+      ]
+    }
+  ]
+}

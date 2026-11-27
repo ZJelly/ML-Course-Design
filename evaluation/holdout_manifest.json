@@ -1,0 +1,79 @@
+{
+  "frozen_at": "2026-11-25 22:28:23 +0800",
+  "questions": 30,
+  "python": "3.12.4",
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "generation_model": "qwen3:4b-instruct-2507-q4_K_M",
+  "generation_api": "local Ollama",
+  "semantic_gate": 0.55,
+  "temperature": 0,
+  "max_tokens": 650,
+  "retrieval": "BM25+BGE top30 RRF k60 selected5",
+  "rubric": {
+    "point_recall": "A point hits if any marked equivalent child ID is selected.",
+    "answer_correct": "All reference points answered without material error; refusal or error fails answerable questions.",
+    "claim_supported": "Manually check each atomic claim against its quoted original page; substring match alone is insufficient.",
+    "negative_false_answer": "Any substantive answer to a no-answer question is a false answer."
+  },
+  "fingerprints": {
+    "code_sha256": {
+      "ingest.py": "c92892de4d6db77a76b1a7597fd1792e36ea84bca625bdcd6a09c36e78b0cdbb",
+      "indexing.py": "46640a2e95012edb747c54253c3707e78e97cc88b7a57cd6d9721845221e4553",
+      "retrieval.py": "4aa10c153d9ea4dfdc20fcb4961633c71e5cccc767af28a64eda608859a86cd7",
+      "qa.py": "e014732cdb5ba5902ac319494cc6084cced132228c07530be844b97b8f7cb7f3",
+      "app.py": "a127097d55b46888aa21b3545540b42771a33d94b224fe32f36a5d3011d272bf",
+      "evaluation/run_holdout.py": "d3e503eb4239b9746c734ec29d3fc7888b86edfe5228e131b8f5cf57eed8b6ec",
+      "evaluation/new_holdout_questions.json": "d5286122edebf684927ad3ab165fa08868212ecccc245f62122f8930861039f8"
+    },
+    "index_sha256": "d931eb364fcccbca07296b4e461db55be6ea16b35522b60b7d56fcbc4ac5bdf0",
+    "vectors_sha256": "356ddc71fd15151404239dab3a411f83e51951bcf39fe1dd4113a6fbf7fe4a2f",
+    "sources": [
+      [
+        "算法与数据结构-图.pdf",
+        "ce53da5c451e47bb1b553b4b2736802e82131520cf2a5a44b9775788cf547af7",
+        "5"
+      ],
+      [
+        "算法与数据结构-排序.pdf",
+        "eae85ebc89f83060b9aeb489ef108adaa2f3bc8ff218f8991b2c4e3284fc73ec",
+        "5"
+      ],
+      [
+        "算法与数据结构-查找.pdf",
+        "c854fdcde7e365b9cc634722801582029d9bbf7f00278187e5c6fb5a2e00f147",
+        "5"
+      ],
+      [
+        "算法与数据结构-栈.pdf",
+        "bef252fdbb6101f93c14cfdaed1e55c58b538a310dd75e40c6f6dbfcad9f436d",
+        "5"
+      ],
+      [
+        "算法与数据结构-树与二叉树.pdf",
+        "55b1f2e56dbca3a94c7491b0a305a2a1319e695ce37fdec3af555eae659617e7",
+        "5"
+      ],
+      [
+        "算法与数据结构-线性表.pdf",
+        "fd572b4daa70fd1340d7bf21058ec9d1ac4deed147133ecf1dfdb861c5098e46",
+        "5"
+      ],
+      [
+        "算法与数据结构-绪论.pdf",
+        "c930b0484e3aab210c817ec1df0c1ccb7ba5dc8ed023159858d5f337049cbef7",
+        "5"
+      ],
+      [
+        "算法与数据结构-队列.pdf",
+        "d66f0252fcddaa751dc9ab2311771bbad34301d4668691832b53c881ae7fe3db",
+        "5"
+      ],
+      [
+        "算法与数据结构.pdf",
+        "d65a0681689cd9a9e2ea01519125940c6ac6b5e8eba8d1b87a1decdb1517c91b",
+        "5"
+      ]
+    ]
+  }
+}

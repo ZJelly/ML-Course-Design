@@ -1,0 +1,202 @@
+{
+  "counts": {
+    "exact_original_text_layer": 17,
+    "scanned_visual_check_needed": 6,
+    "text_layer_nonexact": 1
+  },
+  "claims": [
+    {
+      "question": "N01",
+      "claim": 1,
+      "name": "算法与数据结构-绪论.pdf",
+      "pdf_page": 3,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N02",
+      "claim": 1,
+      "name": "算法与数据结构-线性表.pdf",
+      "pdf_page": 47,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N03",
+      "claim": 1,
+      "name": "算法与数据结构-树与二叉树.pdf",
+      "pdf_page": 26,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N04",
+      "claim": 1,
+      "name": "算法与数据结构-树与二叉树.pdf",
+      "pdf_page": 61,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N05",
+      "claim": 1,
+      "name": "算法与数据结构-图.pdf",
+      "pdf_page": 7,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N06",
+      "claim": 1,
+      "name": "算法与数据结构-图.pdf",
+      "pdf_page": 76,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N07",
+      "claim": 1,
+      "name": "算法与数据结构-查找.pdf",
+      "pdf_page": 29,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N08",
+      "claim": 1,
+      "name": "算法与数据结构-排序.pdf",
+      "pdf_page": 79,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N09",
+      "claim": 1,
+      "name": "算法与数据结构-排序.pdf",
+      "pdf_page": 104,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N11",
+      "claim": 1,
+      "name": "算法与数据结构.pdf",
+      "pdf_page": 31,
+      "original_text_layer": false,
+      "quote_in_original_text_layer": null
+    },
+    {
+      "question": "N12",
+      "claim": 1,
+      "name": "算法与数据结构.pdf",
+      "pdf_page": 113,
+      "original_text_layer": false,
+      "quote_in_original_text_layer": null
+    },
+    {
+      "question": "N13",
+      "claim": 1,
+      "name": "算法与数据结构-图.pdf",
+      "pdf_page": 19,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": false
+    },
+    {
+      "question": "N14",
+      "claim": 1,
+      "name": "算法与数据结构-图.pdf",
+      "pdf_page": 13,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N15",
+      "claim": 1,
+      "name": "算法与数据结构-查找.pdf",
+      "pdf_page": 38,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N16",
+      "claim": 1,
+      "name": "算法与数据结构.pdf",
+      "pdf_page": 156,
+      "original_text_layer": false,
+      "quote_in_original_text_layer": null
+    },
+    {
+      "question": "N17",
+      "claim": 1,
+      "name": "算法与数据结构-绪论.pdf",
+      "pdf_page": 38,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N17",
+      "claim": 2,
+      "name": "算法与数据结构.pdf",
+      "pdf_page": 21,
+      "original_text_layer": false,
+      "quote_in_original_text_layer": null
+    },
+    {
+      "question": "N18",
+      "claim": 1,
+      "name": "算法与数据结构.pdf",
+      "pdf_page": 30,
+      "original_text_layer": false,
+      "quote_in_original_text_layer": null
+    },
+    {
+      "question": "N18",
+      "claim": 2,
+      "name": "算法与数据结构.pdf",
+      "pdf_page": 31,
+      "original_text_layer": false,
+      "quote_in_original_text_layer": null
+    },
+    {
+      "question": "N19",
+      "claim": 1,
+      "name": "算法与数据结构-队列.pdf",
+      "pdf_page": 10,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N19",
+      "claim": 2,
+      "name": "算法与数据结构-队列.pdf",
+      "pdf_page": 10,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N22",
+      "claim": 1,
+      "name": "算法与数据结构-查找.pdf",
+      "pdf_page": 53,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N24",
+      "claim": 1,
+      "name": "算法与数据结构-图.pdf",
+      "pdf_page": 76,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    },
+    {
+      "question": "N25",
+      "claim": 1,
+      "name": "算法与数据结构-查找.pdf",
+      "pdf_page": 71,
+      "original_text_layer": true,
+      "quote_in_original_text_layer": true
+    }
+  ],
+  "scope": "Original PDF page text presence only; semantic support needs separate review."
+}

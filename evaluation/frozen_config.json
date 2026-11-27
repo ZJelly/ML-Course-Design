@@ -1,0 +1,15 @@
+{
+  "frozen_at": "2026-11-20",
+  "purpose": "Hold-out retrieval evaluation; no parameter changes after inspecting test results",
+  "test_question_count": 40,
+  "test_questions_sha256": "4e4e545a145eb05e0fc7dc5008540c9179680ae323291ce767fa92a9c9b1bb06",
+  "retrieval_py_sha256": "ac8a3a960a9f9be9e068ddc2ca9f2ac29cad801aa0924850bb88861f73341c1f",
+  "qa_py_sha256": "b04643222c0e34e1db86692b35722c801a52ed0633d1c2ddcf8b90af0f9fa23c",
+  "sqlite_sha256": "b06aecf6ed074822ce45d70079381dc8ca38b4862bfee98776a2888aacf6b8c6",
+  "embeddings_sha256": "4ee6dde3deb01ba75b5566443d2c6d7336a6a53d068e395d2c0eadad5",
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "candidate_count": 5,
+  "semantic_gate": 0.55,
+  "query_expansion": "FIFO -> 先进先出 队列; LIFO -> 后进先出 栈"
+}

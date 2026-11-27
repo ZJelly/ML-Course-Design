@@ -1,0 +1,3041 @@
+{
+  "summary": {
+    "questions": 40,
+    "answerable": 31,
+    "no_answer": 9,
+    "bm25_recall_at_5": 0.6764705882352942,
+    "semantic_recall_at_5": 0.7058823529411765,
+    "negative_gate_false_answer_rate": 0.1111111111111111,
+    "positive_gate_answer_rate": 1.0,
+    "mean_bm25_ms": 10.45,
+    "mean_semantic_ms": 17.990000000000002,
+    "semantic_gate": 0.55
+  },
+  "questions": [
+    {
+      "id": "T01",
+      "type": "直接查找",
+      "question": "顺序表如何表示逻辑相邻元素之间的关系？",
+      "status": "可回答",
+      "gold_ids": [
+        "635a80c38ac42d956423"
+      ],
+      "bm25": [
+        {
+          "id": "ef33d3b65514cb8ccfc7",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 26,
+          "score": 63.6432
+        },
+        {
+          "id": "e37f2d0339f3dcce5329",
+          "name": "算法与数据结构.pdf",
+          "page": 15,
+          "score": 55.5049
+        },
+        {
+          "id": "6f4c2f6807f8114cab1c",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 18,
+          "score": 52.1717
+        },
+        {
+          "id": "6f769790ea2454ba0ead",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 23,
+          "score": 51.8562
+        },
+        {
+          "id": "6e7ad83a080f21363af0",
+          "name": "算法与数据结构.pdf",
+          "page": 12,
+          "score": 49.3497
+        }
+      ],
+      "semantic": [
+        {
+          "id": "ef33d3b65514cb8ccfc7",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 26,
+          "score": 0.7213
+        },
+        {
+          "id": "6f4c2f6807f8114cab1c",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 18,
+          "score": 0.6704
+        },
+        {
+          "id": "6f769790ea2454ba0ead",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 23,
+          "score": 0.6677
+        },
+        {
+          "id": "11539727c61c456df5eb",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 19,
+          "score": 0.655
+        },
+        {
+          "id": "635a80c38ac42d956423",
+          "name": "算法与数据结构.pdf",
+          "page": 28,
+          "score": 0.6508
+        }
+      ],
+      "bm25_ms": 13.7,
+      "semantic_ms": 24.8,
+      "gate_answer": true
+    },
+    {
+      "id": "T02",
+      "type": "直接查找",
+      "question": "顺序表的表空间已满时还能正常插入新元素吗？",
+      "status": "可回答",
+      "gold_ids": [
+        "1a0e0afd8e87d7c86026"
+      ],
+      "bm25": [
+        {
+          "id": "1a0e0afd8e87d7c86026",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 13,
+          "score": 46.2979
+        },
+        {
+          "id": "f25d08ffbda9e375633a",
+          "name": "算法与数据结构.pdf",
+          "page": 84,
+          "score": 33.6099
+        },
+        {
+          "id": "bf0ccca621a48e9f0417",
+          "name": "算法与数据结构.pdf",
+          "page": 62,
+          "score": 31.2029
+        },
+        {
+          "id": "db5b6e5af1954c667dfd",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 31.0733
+        },
+        {
+          "id": "86dd5d2d9568008979e6",
+          "name": "算法与数据结构.pdf",
+          "page": 87,
+          "score": 30.4798
+        }
+      ],
+      "semantic": [
+        {
+          "id": "4490539434fc50712347",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 22,
+          "score": 0.6166
+        },
+        {
+          "id": "2713b54565ef85204d1b",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 16,
+          "score": 0.6108
+        },
+        {
+          "id": "12f88caa63d7f6f7e653",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 14,
+          "score": 0.61
+        },
+        {
+          "id": "1a0e0afd8e87d7c86026",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 13,
+          "score": 0.6064
+        },
+        {
+          "id": "1df97d9d63635af4bfcc",
+          "name": "算法与数据结构.pdf",
+          "page": 29,
+          "score": 0.5909
+        }
+      ],
+      "bm25_ms": 12.2,
+      "semantic_ms": 18.6,
+      "gate_answer": true
+    },
+    {
+      "id": "T03",
+      "type": "直接查找",
+      "question": "课件中的顺序栈以 top 的什么值表示空栈？",
+      "status": "可回答",
+      "gold_ids": [
+        "80d70252e7ff50758b90"
+      ],
+      "bm25": [
+        {
+          "id": "57646f14838b4ccec999",
+          "name": "算法与数据结构.pdf",
+          "page": 59,
+          "score": 46.7596
+        },
+        {
+          "id": "062bd7c5954d105e4a0d",
+          "name": "算法与数据结构.pdf",
+          "page": 50,
+          "score": 45.8005
+        },
+        {
+          "id": "8437e3de3ffebe6dad8c",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 7,
+          "score": 43.2978
+        },
+        {
+          "id": "5749fc482e26506feb85",
+          "name": "算法与数据结构.pdf",
+          "page": 52,
+          "score": 41.4482
+        },
+        {
+          "id": "55775715bf2e0b2f489d",
+          "name": "算法与数据结构.pdf",
+          "page": 49,
+          "score": 39.0628
+        }
+      ],
+      "semantic": [
+        {
+          "id": "d2f0cbefed45590ad671",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 6,
+          "score": 0.7361
+        },
+        {
+          "id": "80d70252e7ff50758b90",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 10,
+          "score": 0.724
+        },
+        {
+          "id": "062bd7c5954d105e4a0d",
+          "name": "算法与数据结构.pdf",
+          "page": 50,
+          "score": 0.7134
+        },
+        {
+          "id": "55775715bf2e0b2f489d",
+          "name": "算法与数据结构.pdf",
+          "page": 49,
+          "score": 0.7084
+        },
+        {
+          "id": "fe1447acb756a0a691d7",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 13,
+          "score": 0.7062
+        }
+      ],
+      "bm25_ms": 11.1,
+      "semantic_ms": 17.6,
+      "gate_answer": true
+    },
+    {
+      "id": "T04",
+      "type": "直接查找",
+      "question": "链栈的插入和删除操作限制在链表的哪个位置？",
+      "status": "可回答",
+      "gold_ids": [
+        "46c093f4c669babd97ca"
+      ],
+      "bm25": [
+        {
+          "id": "46c093f4c669babd97ca",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 18,
+          "score": 77.0719
+        },
+        {
+          "id": "023323d4ff356bb86c89",
+          "name": "算法与数据结构.pdf",
+          "page": 53,
+          "score": 68.7628
+        },
+        {
+          "id": "c0c41eabf72e9c81d69b",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 32,
+          "score": 56.0348
+        },
+        {
+          "id": "41210679a733070fbb0a",
+          "name": "算法与数据结构.pdf",
+          "page": 47,
+          "score": 50.6692
+        },
+        {
+          "id": "96230ab429f42f2446fe",
+          "name": "算法与数据结构.pdf",
+          "page": 43,
+          "score": 46.0027
+        }
+      ],
+      "semantic": [
+        {
+          "id": "46c093f4c669babd97ca",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 18,
+          "score": 0.7152
+        },
+        {
+          "id": "c0c41eabf72e9c81d69b",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 32,
+          "score": 0.6988
+        },
+        {
+          "id": "d492c616beafc98efb8b",
+          "name": "算法与数据结构.pdf",
+          "page": 44,
+          "score": 0.6667
+        },
+        {
+          "id": "adc1e4fc5fd877949930",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 37,
+          "score": 0.6634
+        },
+        {
+          "id": "023323d4ff356bb86c89",
+          "name": "算法与数据结构.pdf",
+          "page": 53,
+          "score": 0.6384
+        }
+      ],
+      "bm25_ms": 9.7,
+      "semantic_ms": 18.5,
+      "gate_answer": true
+    },
+    {
+      "id": "T05",
+      "type": "直接查找",
+      "question": "栈在程序设计语言中的一个重要应用是什么？",
+      "status": "可回答",
+      "gold_ids": [
+        "b60c9d06273d459ac6fa"
+      ],
+      "bm25": [
+        {
+          "id": "b60c9d06273d459ac6fa",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 28,
+          "score": 56.0424
+        },
+        {
+          "id": "8faf18b2528c4869b717",
+          "name": "算法与数据结构.pdf",
+          "page": 56,
+          "score": 51.9687
+        },
+        {
+          "id": "950c77d9b0d065395ea4",
+          "name": "算法与数据结构.pdf",
+          "page": 18,
+          "score": 48.8537
+        },
+        {
+          "id": "f737cf78a25d17070e91",
+          "name": "算法与数据结构.pdf",
+          "page": 18,
+          "score": 45.6622
+        },
+        {
+          "id": "57646f14838b4ccec999",
+          "name": "算法与数据结构.pdf",
+          "page": 59,
+          "score": 41.2674
+        }
+      ],
+      "semantic": [
+        {
+          "id": "b60c9d06273d459ac6fa",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 28,
+          "score": 0.6983
+        },
+        {
+          "id": "0629defa04fd3b7b276a",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 3,
+          "score": 0.6137
+        },
+        {
+          "id": "0d4d8caff5802490e2f6",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 17,
+          "score": 0.5836
+        },
+        {
+          "id": "55775715bf2e0b2f489d",
+          "name": "算法与数据结构.pdf",
+          "page": 49,
+          "score": 0.5828
+        },
+        {
+          "id": "8a2f90704f9591bb5fc5",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 14,
+          "score": 0.58
+        }
+      ],
+      "bm25_ms": 13.6,
+      "semantic_ms": 19.8,
+      "gate_answer": true
+    },
+    {
+      "id": "T06",
+      "type": "直接查找",
+      "question": "顺序队列的“假溢出”指什么情况？",
+      "status": "可回答",
+      "gold_ids": [
+        "552cffc872d3c33cb1f0"
+      ],
+      "bm25": [
+        {
+          "id": "b7a5ccc88aff7fcb55be",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 46.3748
+        },
+        {
+          "id": "552cffc872d3c33cb1f0",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 8,
+          "score": 45.3886
+        },
+        {
+          "id": "b74ab9b94734291df29c",
+          "name": "算法与数据结构.pdf",
+          "page": 71,
+          "score": 42.9817
+        },
+        {
+          "id": "4c3f5975c7e5c3b1ce9c",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 42.691
+        },
+        {
+          "id": "ee4b20bd2e405a5b3471",
+          "name": "算法与数据结构.pdf",
+          "page": 205,
+          "score": 39.6658
+        }
+      ],
+      "semantic": [
+        {
+          "id": "b7a5ccc88aff7fcb55be",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 0.6791
+        },
+        {
+          "id": "552cffc872d3c33cb1f0",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 8,
+          "score": 0.6752
+        },
+        {
+          "id": "4c3f5975c7e5c3b1ce9c",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 0.6627
+        },
+        {
+          "id": "5f587286571bf52b88f6",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 56,
+          "score": 0.5741
+        },
+        {
+          "id": "f446e12c6b281b072b8e",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 32,
+          "score": 0.5724
+        }
+      ],
+      "bm25_ms": 9.1,
+      "semantic_ms": 18.6,
+      "gate_answer": true
+    },
+    {
+      "id": "T07",
+      "type": "直接查找",
+      "question": "链队列同时带有哪些指针？",
+      "status": "可回答",
+      "gold_ids": [
+        "d2de4b774b83e7dc5a70"
+      ],
+      "bm25": [
+        {
+          "id": "d2de4b774b83e7dc5a70",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 22,
+          "score": 49.3834
+        },
+        {
+          "id": "d45980457698880356d9",
+          "name": "算法与数据结构.pdf",
+          "page": 66,
+          "score": 41.6063
+        },
+        {
+          "id": "f446e12c6b281b072b8e",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 32,
+          "score": 36.5806
+        },
+        {
+          "id": "b74ab9b94734291df29c",
+          "name": "算法与数据结构.pdf",
+          "page": 71,
+          "score": 33.536
+        },
+        {
+          "id": "0d6592107a69f185606a",
+          "name": "算法与数据结构.pdf",
+          "page": 71,
+          "score": 30.2828
+        }
+      ],
+      "semantic": [
+        {
+          "id": "d2de4b774b83e7dc5a70",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 22,
+          "score": 0.7186
+        },
+        {
+          "id": "9ec9797939f8fc63af68",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 23,
+          "score": 0.6685
+        },
+        {
+          "id": "d45980457698880356d9",
+          "name": "算法与数据结构.pdf",
+          "page": 66,
+          "score": 0.6663
+        },
+        {
+          "id": "a1f386c7468021d6d11f",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 26,
+          "score": 0.6288
+        },
+        {
+          "id": "eb95e9e6b3014b6e9cd3",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 29,
+          "score": 0.6167
+        }
+      ],
+      "bm25_ms": 8.3,
+      "semantic_ms": 16.9,
+      "gate_answer": true
+    },
+    {
+      "id": "T08",
+      "type": "直接查找",
+      "question": "树中结点的度指什么？",
+      "status": "可回答",
+      "gold_ids": [
+        "b480ff60a52484c161f7"
+      ],
+      "bm25": [
+        {
+          "id": "23dd40b08d86b3e565a2",
+          "name": "算法与数据结构.pdf",
+          "page": 190,
+          "score": 29.4396
+        },
+        {
+          "id": "b480ff60a52484c161f7",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 6,
+          "score": 26.6384
+        },
+        {
+          "id": "4ae7bbdc081f760b2017",
+          "name": "算法与数据结构.pdf",
+          "page": 22,
+          "score": 25.7034
+        },
+        {
+          "id": "417a8de6583b9b6309d3",
+          "name": "算法与数据结构.pdf",
+          "page": 99,
+          "score": 24.8802
+        },
+        {
+          "id": "c7240010ed8f13b0286c",
+          "name": "算法与数据结构.pdf",
+          "page": 169,
+          "score": 24.7936
+        }
+      ],
+      "semantic": [
+        {
+          "id": "b480ff60a52484c161f7",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 6,
+          "score": 0.732
+        },
+        {
+          "id": "ea9442fe96cf8d3c6590",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 0.6927
+        },
+        {
+          "id": "aa3148132f391d93f1f6",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 0.6706
+        },
+        {
+          "id": "e0290eea6544b1ed9d26",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 60,
+          "score": 0.6697
+        },
+        {
+          "id": "dbf6c78692da27b80ce3",
+          "name": "算法与数据结构.pdf",
+          "page": 93,
+          "score": 0.6338
+        }
+      ],
+      "bm25_ms": 6.9,
+      "semantic_ms": 16.9,
+      "gate_answer": true
+    },
+    {
+      "id": "T09",
+      "type": "直接查找",
+      "question": "一棵树的度如何确定？",
+      "status": "可回答",
+      "gold_ids": [
+        "b480ff60a52484c161f7"
+      ],
+      "bm25": [
+        {
+          "id": "5b97e7d83e89bea1ff13",
+          "name": "算法与数据结构.pdf",
+          "page": 125,
+          "score": 26.89
+        },
+        {
+          "id": "3870bd32da85df603b3e",
+          "name": "算法与数据结构.pdf",
+          "page": 113,
+          "score": 25.6355
+        },
+        {
+          "id": "7953ec6aa5b573ac747a",
+          "name": "算法与数据结构.pdf",
+          "page": 126,
+          "score": 25.002
+        },
+        {
+          "id": "c540bd53f74c063fb819",
+          "name": "算法与数据结构.pdf",
+          "page": 149,
+          "score": 23.658
+        },
+        {
+          "id": "0e0e98a54a58ce5b4254",
+          "name": "算法与数据结构.pdf",
+          "page": 125,
+          "score": 23.5642
+        }
+      ],
+      "semantic": [
+        {
+          "id": "fb2fee9e169dbe1ef8f4",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 26,
+          "score": 0.6285
+        },
+        {
+          "id": "b166df5665ada57c1765",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 61,
+          "score": 0.6067
+        },
+        {
+          "id": "aa3148132f391d93f1f6",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 0.6025
+        },
+        {
+          "id": "b480ff60a52484c161f7",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 6,
+          "score": 0.6021
+        },
+        {
+          "id": "aa852a786fac5363e50d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 80,
+          "score": 0.6018
+        }
+      ],
+      "bm25_ms": 7.2,
+      "semantic_ms": 17.7,
+      "gate_answer": true
+    },
+    {
+      "id": "T10",
+      "type": "直接查找",
+      "question": "完全二叉树的结点编号与相应满二叉树有什么关系？",
+      "status": "可回答",
+      "gold_ids": [
+        "a4190e0adc25ad417161"
+      ],
+      "bm25": [
+        {
+          "id": "a4190e0adc25ad417161",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 17,
+          "score": 92.7632
+        },
+        {
+          "id": "d75d111d5df5e3d0ae4f",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 84.8594
+        },
+        {
+          "id": "7869461846303a1bb8e3",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 16,
+          "score": 76.1472
+        },
+        {
+          "id": "0b1724076edbd97df865",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 74.3215
+        },
+        {
+          "id": "5bd2a90d6590e5959ba3",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 21,
+          "score": 55.8138
+        }
+      ],
+      "semantic": [
+        {
+          "id": "7869461846303a1bb8e3",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 16,
+          "score": 0.7898
+        },
+        {
+          "id": "a4190e0adc25ad417161",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 17,
+          "score": 0.7886
+        },
+        {
+          "id": "0b1724076edbd97df865",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 0.7835
+        },
+        {
+          "id": "d75d111d5df5e3d0ae4f",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 0.7818
+        },
+        {
+          "id": "5bd2a90d6590e5959ba3",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 21,
+          "score": 0.7688
+        }
+      ],
+      "bm25_ms": 12.6,
+      "semantic_ms": 16.3,
+      "gate_answer": true
+    },
+    {
+      "id": "T11",
+      "type": "直接查找",
+      "question": "中根遍历二叉树时，访问根结点发生在左子树还是右子树之前？",
+      "status": "可回答",
+      "gold_ids": [
+        "463bab69493102e964a5"
+      ],
+      "bm25": [
+        {
+          "id": "0b0917b9aa370e69555d",
+          "name": "算法与数据结构.pdf",
+          "page": 109,
+          "score": 82.1645
+        },
+        {
+          "id": "859763b8116a38abb1cd",
+          "name": "算法与数据结构.pdf",
+          "page": 112,
+          "score": 81.9998
+        },
+        {
+          "id": "8bb13bdf36ace8192c45",
+          "name": "算法与数据结构.pdf",
+          "page": 111,
+          "score": 79.3744
+        },
+        {
+          "id": "23d87c950b3ff605cc0e",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 38,
+          "score": 77.6603
+        },
+        {
+          "id": "3870bd32da85df603b3e",
+          "name": "算法与数据结构.pdf",
+          "page": 113,
+          "score": 76.5516
+        }
+      ],
+      "semantic": [
+        {
+          "id": "04040cfaed75e28f5d81",
+          "name": "算法与数据结构.pdf",
+          "page": 113,
+          "score": 0.7607
+        },
+        {
+          "id": "3870bd32da85df603b3e",
+          "name": "算法与数据结构.pdf",
+          "page": 113,
+          "score": 0.7587
+        },
+        {
+          "id": "463bab69493102e964a5",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 37,
+          "score": 0.7497
+        },
+        {
+          "id": "23d87c950b3ff605cc0e",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 38,
+          "score": 0.7479
+        },
+        {
+          "id": "088ca8f11fa65a9ca0c8",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 40,
+          "score": 0.7399
+        }
+      ],
+      "bm25_ms": 15.6,
+      "semantic_ms": 18.6,
+      "gate_answer": true
+    },
+    {
+      "id": "T12",
+      "type": "直接查找",
+      "question": "图的邻接矩阵用什么存储顶点之间的关系？",
+      "status": "可回答",
+      "gold_ids": [
+        "6e120a5bdfc62ea98424"
+      ],
+      "bm25": [
+        {
+          "id": "3e47f1e6960046d11c01",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23,
+          "score": 68.8308
+        },
+        {
+          "id": "61f9866d5e767f179cdb",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22,
+          "score": 67.5028
+        },
+        {
+          "id": "384386f908c2a9d378d6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 24,
+          "score": 65.1255
+        },
+        {
+          "id": "1e7c72d0da8b1cb37508",
+          "name": "算法与数据结构.pdf",
+          "page": 138,
+          "score": 64.9336
+        },
+        {
+          "id": "392a6b55c6e4ff0fe013",
+          "name": "算法与数据结构.pdf",
+          "page": 137,
+          "score": 62.1787
+        }
+      ],
+      "semantic": [
+        {
+          "id": "61f9866d5e767f179cdb",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22,
+          "score": 0.8324
+        },
+        {
+          "id": "3e47f1e6960046d11c01",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23,
+          "score": 0.8039
+        },
+        {
+          "id": "1e7c72d0da8b1cb37508",
+          "name": "算法与数据结构.pdf",
+          "page": 138,
+          "score": 0.7802
+        },
+        {
+          "id": "c3f5288d2224014259e3",
+          "name": "算法与数据结构-图.pdf",
+          "page": 28,
+          "score": 0.7651
+        },
+        {
+          "id": "384386f908c2a9d378d6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 24,
+          "score": 0.7532
+        }
+      ],
+      "bm25_ms": 9.4,
+      "semantic_ms": 15.9,
+      "gate_answer": true
+    },
+    {
+      "id": "T13",
+      "type": "直接查找",
+      "question": "邻接表的边表怎样组织一个顶点的邻接点？",
+      "status": "可回答",
+      "gold_ids": [
+        "f83ad179c74fb46f9bc3"
+      ],
+      "bm25": [
+        {
+          "id": "0c3bb5bc31049c776f32",
+          "name": "算法与数据结构.pdf",
+          "page": 139,
+          "score": 63.802
+        },
+        {
+          "id": "f83ad179c74fb46f9bc3",
+          "name": "算法与数据结构-图.pdf",
+          "page": 29,
+          "score": 62.0094
+        },
+        {
+          "id": "07a8c9b64f858e1ee7fd",
+          "name": "算法与数据结构-图.pdf",
+          "page": 31,
+          "score": 59.6029
+        },
+        {
+          "id": "4ca7f13dc71b7616dac5",
+          "name": "算法与数据结构.pdf",
+          "page": 140,
+          "score": 58.0601
+        },
+        {
+          "id": "bc3c48f33ebf5fa25b4d",
+          "name": "算法与数据结构.pdf",
+          "page": 141,
+          "score": 57.7229
+        }
+      ],
+      "semantic": [
+        {
+          "id": "bc3c48f33ebf5fa25b4d",
+          "name": "算法与数据结构.pdf",
+          "page": 141,
+          "score": 0.6816
+        },
+        {
+          "id": "dd209832b52527ef5644",
+          "name": "算法与数据结构.pdf",
+          "page": 141,
+          "score": 0.6806
+        },
+        {
+          "id": "fb8bcb1e888b30eff702",
+          "name": "算法与数据结构-图.pdf",
+          "page": 34,
+          "score": 0.6706
+        },
+        {
+          "id": "0c3bb5bc31049c776f32",
+          "name": "算法与数据结构.pdf",
+          "page": 139,
+          "score": 0.6649
+        },
+        {
+          "id": "71d1202399fd4b73ea5d",
+          "name": "算法与数据结构.pdf",
+          "page": 139,
+          "score": 0.651
+        }
+      ],
+      "bm25_ms": 11.7,
+      "semantic_ms": 20.2,
+      "gate_answer": true
+    },
+    {
+      "id": "T14",
+      "type": "直接查找",
+      "question": "最短路径和最小生成树分别优化什么？",
+      "status": "可回答",
+      "gold_ids": [
+        "b7de598126a1ee167160"
+      ],
+      "bm25": [
+        {
+          "id": "b7de598126a1ee167160",
+          "name": "算法与数据结构-图.pdf",
+          "page": 66,
+          "score": 53.2033
+        },
+        {
+          "id": "f6f2efc84b416483ed92",
+          "name": "算法与数据结构-图.pdf",
+          "page": 97,
+          "score": 52.5545
+        },
+        {
+          "id": "8e6054a3f3d4cb2ee669",
+          "name": "算法与数据结构-图.pdf",
+          "page": 59,
+          "score": 39.7974
+        },
+        {
+          "id": "59397b867765ea74099f",
+          "name": "算法与数据结构-图.pdf",
+          "page": 3,
+          "score": 38.4976
+        },
+        {
+          "id": "c7240010ed8f13b0286c",
+          "name": "算法与数据结构.pdf",
+          "page": 169,
+          "score": 37.0465
+        }
+      ],
+      "semantic": [
+        {
+          "id": "f6f2efc84b416483ed92",
+          "name": "算法与数据结构-图.pdf",
+          "page": 97,
+          "score": 0.6769
+        },
+        {
+          "id": "b7de598126a1ee167160",
+          "name": "算法与数据结构-图.pdf",
+          "page": 66,
+          "score": 0.6762
+        },
+        {
+          "id": "6c0444aff37be8e7d0cb",
+          "name": "算法与数据结构-图.pdf",
+          "page": 64,
+          "score": 0.6442
+        },
+        {
+          "id": "5b246c3aa8a35b387c6a",
+          "name": "算法与数据结构-图.pdf",
+          "page": 63,
+          "score": 0.6386
+        },
+        {
+          "id": "cb0d4939869f4e8f79ec",
+          "name": "算法与数据结构-图.pdf",
+          "page": 58,
+          "score": 0.6382
+        }
+      ],
+      "bm25_ms": 10.0,
+      "semantic_ms": 18.9,
+      "gate_answer": true
+    },
+    {
+      "id": "T15",
+      "type": "直接查找",
+      "question": "平衡二叉树结点的平衡因子是什么？",
+      "status": "可回答",
+      "gold_ids": [
+        "70647264f9a41f6ba48d"
+      ],
+      "bm25": [
+        {
+          "id": "5552bf800e7184cff766",
+          "name": "算法与数据结构.pdf",
+          "page": 180,
+          "score": 78.1166
+        },
+        {
+          "id": "70647264f9a41f6ba48d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 71,
+          "score": 76.8752
+        },
+        {
+          "id": "587c66ee98d2013f454d",
+          "name": "算法与数据结构.pdf",
+          "page": 180,
+          "score": 73.3002
+        },
+        {
+          "id": "e28a5b803186aa597163",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 73,
+          "score": 70.6543
+        },
+        {
+          "id": "2343ce4f39bc98d151e8",
+          "name": "算法与数据结构.pdf",
+          "page": 183,
+          "score": 69.9883
+        }
+      ],
+      "semantic": [
+        {
+          "id": "70647264f9a41f6ba48d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 71,
+          "score": 0.7399
+        },
+        {
+          "id": "74beaa56e8507059a569",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 74,
+          "score": 0.7331
+        },
+        {
+          "id": "5552bf800e7184cff766",
+          "name": "算法与数据结构.pdf",
+          "page": 180,
+          "score": 0.7321
+        },
+        {
+          "id": "829fdc5812ba9e8c857a",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 72,
+          "score": 0.7233
+        },
+        {
+          "id": "55b0bb68af81e46a506a",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 77,
+          "score": 0.7176
+        }
+      ],
+      "bm25_ms": 8.1,
+      "semantic_ms": 18.3,
+      "gate_answer": true
+    },
+    {
+      "id": "T16",
+      "type": "直接查找",
+      "question": "冒泡排序的一趟通常把哪类元素移动到最后？",
+      "status": "可回答",
+      "gold_ids": [
+        "081b93c71b8575e77d5c"
+      ],
+      "bm25": [
+        {
+          "id": "081b93c71b8575e77d5c",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 45,
+          "score": 55.2005
+        },
+        {
+          "id": "75ac6198387738a27005",
+          "name": "算法与数据结构.pdf",
+          "page": 196,
+          "score": 51.9605
+        },
+        {
+          "id": "51d3dc8970a4095f2e54",
+          "name": "算法与数据结构.pdf",
+          "page": 195,
+          "score": 51.2883
+        },
+        {
+          "id": "461eaa81028efa2ace7e",
+          "name": "算法与数据结构.pdf",
+          "page": 195,
+          "score": 49.5639
+        },
+        {
+          "id": "ee4b20bd2e405a5b3471",
+          "name": "算法与数据结构.pdf",
+          "page": 205,
+          "score": 40.8286
+        }
+      ],
+      "semantic": [
+        {
+          "id": "081b93c71b8575e77d5c",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 45,
+          "score": 0.7338
+        },
+        {
+          "id": "5f587286571bf52b88f6",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 56,
+          "score": 0.6571
+        },
+        {
+          "id": "461eaa81028efa2ace7e",
+          "name": "算法与数据结构.pdf",
+          "page": 195,
+          "score": 0.6501
+        },
+        {
+          "id": "ed4ab6510eec8e04b576",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 55,
+          "score": 0.6472
+        },
+        {
+          "id": "b58fa43f08e823c961ef",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 46,
+          "score": 0.6399
+        }
+      ],
+      "bm25_ms": 12.2,
+      "semantic_ms": 18.1,
+      "gate_answer": true
+    },
+    {
+      "id": "T17",
+      "type": "直接查找",
+      "question": "直接选择排序每一趟先找出什么元素？",
+      "status": "可回答",
+      "gold_ids": [
+        "c307991685d8cbe70792"
+      ],
+      "bm25": [
+        {
+          "id": "c307991685d8cbe70792",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 65,
+          "score": 50.0035
+        },
+        {
+          "id": "1b4ec5b517c6b8d1a546",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 64,
+          "score": 46.8409
+        },
+        {
+          "id": "1d1cfe72d83149b91dd6",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 76,
+          "score": 43.0832
+        },
+        {
+          "id": "b51ee2dda509b6b7d84b",
+          "name": "算法与数据结构.pdf",
+          "page": 198,
+          "score": 42.6403
+        },
+        {
+          "id": "78de838de18c0ffac8aa",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 71,
+          "score": 42.458
+        }
+      ],
+      "semantic": [
+        {
+          "id": "1b4ec5b517c6b8d1a546",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 64,
+          "score": 0.7372
+        },
+        {
+          "id": "c307991685d8cbe70792",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 65,
+          "score": 0.7102
+        },
+        {
+          "id": "739875cc87cfd770baad",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 70,
+          "score": 0.6818
+        },
+        {
+          "id": "ffc7dc6be7b58d69c64c",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 68,
+          "score": 0.6818
+        },
+        {
+          "id": "5aa9214cb547cac1bcf6",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 69,
+          "score": 0.6818
+        }
+      ],
+      "bm25_ms": 10.5,
+      "semantic_ms": 17.5,
+      "gate_answer": true
+    },
+    {
+      "id": "T18",
+      "type": "直接查找",
+      "question": "归并排序的核心流程是什么？",
+      "status": "可回答",
+      "gold_ids": [
+        "78f86f8d460d4a7cd9b5"
+      ],
+      "bm25": [
+        {
+          "id": "ee4b20bd2e405a5b3471",
+          "name": "算法与数据结构.pdf",
+          "page": 205,
+          "score": 36.0886
+        },
+        {
+          "id": "78f86f8d460d4a7cd9b5",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 93,
+          "score": 32.7533
+        },
+        {
+          "id": "23dd40b08d86b3e565a2",
+          "name": "算法与数据结构.pdf",
+          "page": 190,
+          "score": 31.9947
+        },
+        {
+          "id": "8bd39988179ee10ff122",
+          "name": "算法与数据结构.pdf",
+          "page": 202,
+          "score": 30.7369
+        },
+        {
+          "id": "f77567aa933a71431173",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 4,
+          "score": 28.9967
+        }
+      ],
+      "semantic": [
+        {
+          "id": "78f86f8d460d4a7cd9b5",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 93,
+          "score": 0.7804
+        },
+        {
+          "id": "217706ed70e5d53f8078",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 94,
+          "score": 0.7214
+        },
+        {
+          "id": "229464b55c367a2b7cb1",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 98,
+          "score": 0.7214
+        },
+        {
+          "id": "b22a03f1ad314ef4b76b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 97,
+          "score": 0.7214
+        },
+        {
+          "id": "2ff87453f6675e9ca102",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 95,
+          "score": 0.7214
+        }
+      ],
+      "bm25_ms": 8.4,
+      "semantic_ms": 18.8,
+      "gate_answer": true
+    },
+    {
+      "id": "T19",
+      "type": "直接查找",
+      "question": "大顶堆中父结点与孩子结点的值满足什么关系？",
+      "status": "可回答",
+      "gold_ids": [
+        "d3a7ad184347c1d0779f"
+      ],
+      "bm25": [
+        {
+          "id": "d3a7ad184347c1d0779f",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 78,
+          "score": 57.7774
+        },
+        {
+          "id": "e54d4e2a6170d8c2cf04",
+          "name": "算法与数据结构.pdf",
+          "page": 199,
+          "score": 55.7108
+        },
+        {
+          "id": "51eb6e41048642d5a082",
+          "name": "算法与数据结构.pdf",
+          "page": 200,
+          "score": 47.8114
+        },
+        {
+          "id": "0b1724076edbd97df865",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 44.7657
+        },
+        {
+          "id": "ff10a33f2b620e285565",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 80,
+          "score": 44.4056
+        }
+      ],
+      "semantic": [
+        {
+          "id": "ea9442fe96cf8d3c6590",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 0.6226
+        },
+        {
+          "id": "2d0ed5dec77dca9994ee",
+          "name": "算法与数据结构.pdf",
+          "page": 98,
+          "score": 0.6065
+        },
+        {
+          "id": "d3a7ad184347c1d0779f",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 78,
+          "score": 0.6054
+        },
+        {
+          "id": "c8663493f5bd54155a0a",
+          "name": "算法与数据结构.pdf",
+          "page": 97,
+          "score": 0.5684
+        },
+        {
+          "id": "0b1724076edbd97df865",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 0.5673
+        }
+      ],
+      "bm25_ms": 10.3,
+      "semantic_ms": 18.2,
+      "gate_answer": true
+    },
+    {
+      "id": "T20",
+      "type": "直接查找",
+      "question": "算法的有穷性要求什么？",
+      "status": "可回答",
+      "gold_ids": [
+        "233ec0132fb8ef2f03f9"
+      ],
+      "bm25": [
+        {
+          "id": "fb1d74b46b904cef3a8d",
+          "name": "算法与数据结构.pdf",
+          "page": 170,
+          "score": 29.7541
+        },
+        {
+          "id": "23dd40b08d86b3e565a2",
+          "name": "算法与数据结构.pdf",
+          "page": 190,
+          "score": 27.888
+        },
+        {
+          "id": "233ec0132fb8ef2f03f9",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 33,
+          "score": 26.1027
+        },
+        {
+          "id": "4ae7bbdc081f760b2017",
+          "name": "算法与数据结构.pdf",
+          "page": 22,
+          "score": 24.9614
+        },
+        {
+          "id": "40d41d07d3178a39f0a5",
+          "name": "算法与数据结构.pdf",
+          "page": 23,
+          "score": 22.7754
+        }
+      ],
+      "semantic": [
+        {
+          "id": "233ec0132fb8ef2f03f9",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 33,
+          "score": 0.6162
+        },
+        {
+          "id": "a288bf1d1c8181b8821c",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 37,
+          "score": 0.5747
+        },
+        {
+          "id": "f737cf78a25d17070e91",
+          "name": "算法与数据结构.pdf",
+          "page": 18,
+          "score": 0.5427
+        },
+        {
+          "id": "6d1c3d32ad96a24a271f",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 42,
+          "score": 0.539
+        },
+        {
+          "id": "0486374b7cc2bedbc8f3",
+          "name": "算法与数据结构.pdf",
+          "page": 90,
+          "score": 0.5296
+        }
+      ],
+      "bm25_ms": 7.3,
+      "semantic_ms": 18.5,
+      "gate_answer": true
+    },
+    {
+      "id": "T21",
+      "type": "同义改写",
+      "question": "队尾走到数组末端却仍有空槽，这个现象叫什么？",
+      "status": "可回答",
+      "gold_ids": [
+        "552cffc872d3c33cb1f0"
+      ],
+      "bm25": [
+        {
+          "id": "4ae7bbdc081f760b2017",
+          "name": "算法与数据结构.pdf",
+          "page": 22,
+          "score": 40.2201
+        },
+        {
+          "id": "ff10a33f2b620e285565",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 80,
+          "score": 31.2816
+        },
+        {
+          "id": "dc923719fd26c65c36a8",
+          "name": "算法与数据结构-图.pdf",
+          "page": 75,
+          "score": 30.9599
+        },
+        {
+          "id": "4c3f5975c7e5c3b1ce9c",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 28.6453
+        },
+        {
+          "id": "b74ab9b94734291df29c",
+          "name": "算法与数据结构.pdf",
+          "page": 71,
+          "score": 25.9893
+        }
+      ],
+      "semantic": [
+        {
+          "id": "4c3f5975c7e5c3b1ce9c",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 0.6269
+        },
+        {
+          "id": "b7a5ccc88aff7fcb55be",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 0.6241
+        },
+        {
+          "id": "282b666dfd039fd8c4c6",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 12,
+          "score": 0.6104
+        },
+        {
+          "id": "db5b6e5af1954c667dfd",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 0.6104
+        },
+        {
+          "id": "0b10ef60e089ad6aec2b",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 36,
+          "score": 0.5946
+        }
+      ],
+      "bm25_ms": 11.4,
+      "semantic_ms": 19.5,
+      "gate_answer": true
+    },
+    {
+      "id": "T22",
+      "type": "同义改写",
+      "question": "一棵树里分支最多的结点决定树的哪个量？",
+      "status": "可回答",
+      "gold_ids": [
+        "b480ff60a52484c161f7"
+      ],
+      "bm25": [
+        {
+          "id": "b480ff60a52484c161f7",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 6,
+          "score": 45.2339
+        },
+        {
+          "id": "7953ec6aa5b573ac747a",
+          "name": "算法与数据结构.pdf",
+          "page": 126,
+          "score": 44.2402
+        },
+        {
+          "id": "2a36ce142ba1c3b3a1b2",
+          "name": "算法与数据结构.pdf",
+          "page": 126,
+          "score": 42.4895
+        },
+        {
+          "id": "ea9442fe96cf8d3c6590",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 39.9702
+        },
+        {
+          "id": "aa3148132f391d93f1f6",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 39.8675
+        }
+      ],
+      "semantic": [
+        {
+          "id": "b480ff60a52484c161f7",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 6,
+          "score": 0.6688
+        },
+        {
+          "id": "ea9442fe96cf8d3c6590",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 0.6584
+        },
+        {
+          "id": "aa3148132f391d93f1f6",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 0.6522
+        },
+        {
+          "id": "c8663493f5bd54155a0a",
+          "name": "算法与数据结构.pdf",
+          "page": 97,
+          "score": 0.6446
+        },
+        {
+          "id": "f462ad4338aab3b83c13",
+          "name": "算法与数据结构.pdf",
+          "page": 207,
+          "score": 0.625
+        }
+      ],
+      "bm25_ms": 9.7,
+      "semantic_ms": 17.6,
+      "gate_answer": true
+    },
+    {
+      "id": "T23",
+      "type": "同义改写",
+      "question": "重复比较并交换相邻记录来排序，属于什么方法？",
+      "status": "可回答",
+      "gold_ids": [
+        "081b93c71b8575e77d5c"
+      ],
+      "bm25": [
+        {
+          "id": "51d3dc8970a4095f2e54",
+          "name": "算法与数据结构.pdf",
+          "page": 195,
+          "score": 57.7494
+        },
+        {
+          "id": "081b93c71b8575e77d5c",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 45,
+          "score": 53.7984
+        },
+        {
+          "id": "75ac6198387738a27005",
+          "name": "算法与数据结构.pdf",
+          "page": 196,
+          "score": 49.7143
+        },
+        {
+          "id": "515910a8b4a6ea2fcab3",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 58,
+          "score": 45.4059
+        },
+        {
+          "id": "5dee84872cb9bda81731",
+          "name": "算法与数据结构.pdf",
+          "page": 196,
+          "score": 42.6957
+        }
+      ],
+      "semantic": [
+        {
+          "id": "b8f8d48a53c2c2d6de60",
+          "name": "算法与数据结构.pdf",
+          "page": 193,
+          "score": 0.6662
+        },
+        {
+          "id": "515910a8b4a6ea2fcab3",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 58,
+          "score": 0.6544
+        },
+        {
+          "id": "b6a3594f0658d9fe0fe4",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 44,
+          "score": 0.6469
+        },
+        {
+          "id": "081b93c71b8575e77d5c",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 45,
+          "score": 0.6218
+        },
+        {
+          "id": "f4e7169fbd4e9e7fdfd0",
+          "name": "算法与数据结构.pdf",
+          "page": 202,
+          "score": 0.61
+        }
+      ],
+      "bm25_ms": 10.4,
+      "semantic_ms": 18.5,
+      "gate_answer": true
+    },
+    {
+      "id": "T24",
+      "type": "同义改写",
+      "question": "把顶点关系放在二维表里表示，是什么图存储结构？",
+      "status": "可回答",
+      "gold_ids": [
+        "6e120a5bdfc62ea98424"
+      ],
+      "bm25": [
+        {
+          "id": "3e47f1e6960046d11c01",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23,
+          "score": 46.1167
+        },
+        {
+          "id": "61f9866d5e767f179cdb",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22,
+          "score": 45.3167
+        },
+        {
+          "id": "6e120a5bdfc62ea98424",
+          "name": "算法与数据结构-图.pdf",
+          "page": 21,
+          "score": 40.3081
+        },
+        {
+          "id": "e37f2d0339f3dcce5329",
+          "name": "算法与数据结构.pdf",
+          "page": 15,
+          "score": 39.6571
+        },
+        {
+          "id": "4ae7bbdc081f760b2017",
+          "name": "算法与数据结构.pdf",
+          "page": 22,
+          "score": 39.0342
+        }
+      ],
+      "semantic": [
+        {
+          "id": "61f9866d5e767f179cdb",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22,
+          "score": 0.748
+        },
+        {
+          "id": "5c72f95a6bb61f55d866",
+          "name": "算法与数据结构-图.pdf",
+          "page": 20,
+          "score": 0.7134
+        },
+        {
+          "id": "3e47f1e6960046d11c01",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23,
+          "score": 0.6987
+        },
+        {
+          "id": "384386f908c2a9d378d6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 24,
+          "score": 0.6776
+        },
+        {
+          "id": "392a6b55c6e4ff0fe013",
+          "name": "算法与数据结构.pdf",
+          "page": 137,
+          "score": 0.6743
+        }
+      ],
+      "bm25_ms": 12.6,
+      "semantic_ms": 18.7,
+      "gate_answer": true
+    },
+    {
+      "id": "T25",
+      "type": "同义改写",
+      "question": "程序里的自调用函数通常借助哪种结构实现？",
+      "status": "可回答",
+      "gold_ids": [
+        "b60c9d06273d459ac6fa"
+      ],
+      "bm25": [
+        {
+          "id": "8faf18b2528c4869b717",
+          "name": "算法与数据结构.pdf",
+          "page": 56,
+          "score": 40.5149
+        },
+        {
+          "id": "c8fb1fcfd41b9b4cccac",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 105,
+          "score": 37.9446
+        },
+        {
+          "id": "7473df63ad498befa1b3",
+          "name": "算法与数据结构.pdf",
+          "page": 192,
+          "score": 35.7373
+        },
+        {
+          "id": "c97492e3c816a77cd14e",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 36,
+          "score": 34.7944
+        },
+        {
+          "id": "f4e16f91a62574622aa4",
+          "name": "算法与数据结构.pdf",
+          "page": 141,
+          "score": 34.1502
+        }
+      ],
+      "semantic": [
+        {
+          "id": "8faf18b2528c4869b717",
+          "name": "算法与数据结构.pdf",
+          "page": 56,
+          "score": 0.5825
+        },
+        {
+          "id": "8a2f90704f9591bb5fc5",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 14,
+          "score": 0.5818
+        },
+        {
+          "id": "4b82412770bc157eb123",
+          "name": "算法与数据结构.pdf",
+          "page": 40,
+          "score": 0.5795
+        },
+        {
+          "id": "2e46550af873a55f18f4",
+          "name": "算法与数据结构.pdf",
+          "page": 108,
+          "score": 0.5772
+        },
+        {
+          "id": "2e6802fe74384c3950f3",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 29,
+          "score": 0.5737
+        }
+      ],
+      "bm25_ms": 12.5,
+      "semantic_ms": 17.3,
+      "gate_answer": true
+    },
+    {
+      "id": "T26",
+      "type": "跨段落",
+      "question": "顺序栈与链栈分别用数组还是链表保存元素？",
+      "status": "可回答",
+      "gold_ids": [
+        "8437e3de3ffebe6dad8c",
+        "46c093f4c669babd97ca"
+      ],
+      "bm25": [
+        {
+          "id": "8437e3de3ffebe6dad8c",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 7,
+          "score": 47.2244
+        },
+        {
+          "id": "55775715bf2e0b2f489d",
+          "name": "算法与数据结构.pdf",
+          "page": 49,
+          "score": 44.4627
+        },
+        {
+          "id": "062bd7c5954d105e4a0d",
+          "name": "算法与数据结构.pdf",
+          "page": 50,
+          "score": 42.1307
+        },
+        {
+          "id": "caba40ec35535c1ffd5c",
+          "name": "算法与数据结构.pdf",
+          "page": 4,
+          "score": 41.1472
+        },
+        {
+          "id": "57646f14838b4ccec999",
+          "name": "算法与数据结构.pdf",
+          "page": 59,
+          "score": 40.1328
+        }
+      ],
+      "semantic": [
+        {
+          "id": "46c093f4c669babd97ca",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 18,
+          "score": 0.7113
+        },
+        {
+          "id": "7de9b46badb38078e384",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 25,
+          "score": 0.6985
+        },
+        {
+          "id": "c0c41eabf72e9c81d69b",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 32,
+          "score": 0.6882
+        },
+        {
+          "id": "57646f14838b4ccec999",
+          "name": "算法与数据结构.pdf",
+          "page": 59,
+          "score": 0.6792
+        },
+        {
+          "id": "a4ec15433a6a5ba02085",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 19,
+          "score": 0.678
+        }
+      ],
+      "bm25_ms": 11.2,
+      "semantic_ms": 15.6,
+      "gate_answer": true
+    },
+    {
+      "id": "T27",
+      "type": "跨段落",
+      "question": "邻接矩阵与邻接表分别怎样存放图中顶点之间的关系？",
+      "status": "可回答",
+      "gold_ids": [
+        "6e120a5bdfc62ea98424",
+        "f83ad179c74fb46f9bc3"
+      ],
+      "bm25": [
+        {
+          "id": "3e47f1e6960046d11c01",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23,
+          "score": 69.4752
+        },
+        {
+          "id": "cb0191e6412d523ea5cb",
+          "name": "算法与数据结构.pdf",
+          "page": 138,
+          "score": 61.8984
+        },
+        {
+          "id": "392a6b55c6e4ff0fe013",
+          "name": "算法与数据结构.pdf",
+          "page": 137,
+          "score": 59.977
+        },
+        {
+          "id": "dd209832b52527ef5644",
+          "name": "算法与数据结构.pdf",
+          "page": 141,
+          "score": 57.4488
+        },
+        {
+          "id": "61f9866d5e767f179cdb",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22,
+          "score": 56.7528
+        }
+      ],
+      "semantic": [
+        {
+          "id": "61f9866d5e767f179cdb",
+          "name": "算法与数据结构-图.pdf",
+          "page": 22,
+          "score": 0.7904
+        },
+        {
+          "id": "3e47f1e6960046d11c01",
+          "name": "算法与数据结构-图.pdf",
+          "page": 23,
+          "score": 0.7678
+        },
+        {
+          "id": "c3f5288d2224014259e3",
+          "name": "算法与数据结构-图.pdf",
+          "page": 28,
+          "score": 0.7597
+        },
+        {
+          "id": "384386f908c2a9d378d6",
+          "name": "算法与数据结构-图.pdf",
+          "page": 24,
+          "score": 0.7529
+        },
+        {
+          "id": "1e7c72d0da8b1cb37508",
+          "name": "算法与数据结构.pdf",
+          "page": 138,
+          "score": 0.7504
+        }
+      ],
+      "bm25_ms": 13.3,
+      "semantic_ms": 17.8,
+      "gate_answer": true
+    },
+    {
+      "id": "T28",
+      "type": "跨段落",
+      "question": "顺序队列为何会假溢出，循环队列怎样处理这块空间？",
+      "status": "可回答",
+      "gold_ids": [
+        "552cffc872d3c33cb1f0",
+        "ca45ec3951f3fc98f6ca"
+      ],
+      "bm25": [
+        {
+          "id": "b7a5ccc88aff7fcb55be",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 65.3097
+        },
+        {
+          "id": "b74ab9b94734291df29c",
+          "name": "算法与数据结构.pdf",
+          "page": 71,
+          "score": 62.1354
+        },
+        {
+          "id": "f446e12c6b281b072b8e",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 32,
+          "score": 58.6853
+        },
+        {
+          "id": "4c3f5975c7e5c3b1ce9c",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 58.5293
+        },
+        {
+          "id": "ca45ec3951f3fc98f6ca",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 9,
+          "score": 53.0276
+        }
+      ],
+      "semantic": [
+        {
+          "id": "b7a5ccc88aff7fcb55be",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 0.7807
+        },
+        {
+          "id": "b74ab9b94734291df29c",
+          "name": "算法与数据结构.pdf",
+          "page": 71,
+          "score": 0.7187
+        },
+        {
+          "id": "4c3f5975c7e5c3b1ce9c",
+          "name": "算法与数据结构.pdf",
+          "page": 63,
+          "score": 0.7124
+        },
+        {
+          "id": "f446e12c6b281b072b8e",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 32,
+          "score": 0.7099
+        },
+        {
+          "id": "282b666dfd039fd8c4c6",
+          "name": "算法与数据结构-队列.pdf",
+          "page": 12,
+          "score": 0.6919
+        }
+      ],
+      "bm25_ms": 10.5,
+      "semantic_ms": 17.2,
+      "gate_answer": true
+    },
+    {
+      "id": "T29",
+      "type": "易混淆",
+      "question": "平衡二叉树要求每个结点的左右子树高度完全相同吗？",
+      "status": "可回答",
+      "gold_ids": [
+        "70647264f9a41f6ba48d"
+      ],
+      "bm25": [
+        {
+          "id": "70647264f9a41f6ba48d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 71,
+          "score": 65.6523
+        },
+        {
+          "id": "5552bf800e7184cff766",
+          "name": "算法与数据结构.pdf",
+          "page": 180,
+          "score": 65.3124
+        },
+        {
+          "id": "d75d111d5df5e3d0ae4f",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 53.6668
+        },
+        {
+          "id": "587c66ee98d2013f454d",
+          "name": "算法与数据结构.pdf",
+          "page": 180,
+          "score": 53.3996
+        },
+        {
+          "id": "0b1724076edbd97df865",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 53.2606
+        }
+      ],
+      "semantic": [
+        {
+          "id": "70647264f9a41f6ba48d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 71,
+          "score": 0.7627
+        },
+        {
+          "id": "0b1724076edbd97df865",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 0.7217
+        },
+        {
+          "id": "5552bf800e7184cff766",
+          "name": "算法与数据结构.pdf",
+          "page": 180,
+          "score": 0.7106
+        },
+        {
+          "id": "d75d111d5df5e3d0ae4f",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 0.7086
+        },
+        {
+          "id": "7869461846303a1bb8e3",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 16,
+          "score": 0.6922
+        }
+      ],
+      "bm25_ms": 13.9,
+      "semantic_ms": 19.9,
+      "gate_answer": true
+    },
+    {
+      "id": "T30",
+      "type": "易混淆",
+      "question": "大顶堆的父结点必须小于左右孩子结点吗？",
+      "status": "可回答",
+      "gold_ids": [
+        "d3a7ad184347c1d0779f"
+      ],
+      "bm25": [
+        {
+          "id": "d3a7ad184347c1d0779f",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 78,
+          "score": 73.9765
+        },
+        {
+          "id": "847f7e1789b737d8622a",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 59,
+          "score": 52.9917
+        },
+        {
+          "id": "553e717cbe79fdd87a83",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 56,
+          "score": 52.9917
+        },
+        {
+          "id": "1bf9970ab0097f490f3d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 53,
+          "score": 51.9754
+        },
+        {
+          "id": "e54d4e2a6170d8c2cf04",
+          "name": "算法与数据结构.pdf",
+          "page": 199,
+          "score": 49.4095
+        }
+      ],
+      "semantic": [
+        {
+          "id": "d3a7ad184347c1d0779f",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 78,
+          "score": 0.6285
+        },
+        {
+          "id": "ea9442fe96cf8d3c6590",
+          "name": "算法与数据结构.pdf",
+          "page": 96,
+          "score": 0.6063
+        },
+        {
+          "id": "2d0ed5dec77dca9994ee",
+          "name": "算法与数据结构.pdf",
+          "page": 98,
+          "score": 0.5998
+        },
+        {
+          "id": "1bf9970ab0097f490f3d",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 53,
+          "score": 0.577
+        },
+        {
+          "id": "847f7e1789b737d8622a",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 59,
+          "score": 0.5767
+        }
+      ],
+      "bm25_ms": 11.9,
+      "semantic_ms": 19.2,
+      "gate_answer": true
+    },
+    {
+      "id": "T31",
+      "type": "易混淆",
+      "question": "二叉排序树左子树的值应大于根结点吗？",
+      "status": "可回答",
+      "gold_ids": [
+        "d1ff96dd0ddce017c144"
+      ],
+      "bm25": [
+        {
+          "id": "d1ff96dd0ddce017c144",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 33,
+          "score": 60.6588
+        },
+        {
+          "id": "cf6da35bf6d14bed3236",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 39,
+          "score": 59.3801
+        },
+        {
+          "id": "d51eec1d69278aa499ae",
+          "name": "算法与数据结构.pdf",
+          "page": 176,
+          "score": 59.1781
+        },
+        {
+          "id": "1eb4cbab1cdca679389e",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 38,
+          "score": 57.158
+        },
+        {
+          "id": "9c39a25beddab29aa0d0",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 35,
+          "score": 52.5758
+        }
+      ],
+      "semantic": [
+        {
+          "id": "d1ff96dd0ddce017c144",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 33,
+          "score": 0.721
+        },
+        {
+          "id": "01d650615fe471d451e0",
+          "name": "算法与数据结构.pdf",
+          "page": 177,
+          "score": 0.7112
+        },
+        {
+          "id": "d51eec1d69278aa499ae",
+          "name": "算法与数据结构.pdf",
+          "page": 176,
+          "score": 0.7103
+        },
+        {
+          "id": "0b1724076edbd97df865",
+          "name": "算法与数据结构.pdf",
+          "page": 104,
+          "score": 0.7059
+        },
+        {
+          "id": "04040cfaed75e28f5d81",
+          "name": "算法与数据结构.pdf",
+          "page": 113,
+          "score": 0.7049
+        }
+      ],
+      "bm25_ms": 12.3,
+      "semantic_ms": 18.2,
+      "gate_answer": true
+    },
+    {
+      "id": "T32",
+      "type": "无答案",
+      "question": "本学期这门课程的期末试卷总分是多少？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "462b285bec2b305f6fd0",
+          "name": "算法与数据结构-图.pdf",
+          "page": 73,
+          "score": 41.6432
+        },
+        {
+          "id": "e4bd9b07c37b1aa67963",
+          "name": "算法与数据结构.pdf",
+          "page": 156,
+          "score": 39.3692
+        },
+        {
+          "id": "a438d6f7ba16df971e23",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 38.4465
+        },
+        {
+          "id": "963f5ead3a7802b8498d",
+          "name": "算法与数据结构.pdf",
+          "page": 156,
+          "score": 37.2482
+        },
+        {
+          "id": "c8aa0862babad6609608",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 36.2469
+        }
+      ],
+      "semantic": [
+        {
+          "id": "209d9baf67181a1c433b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3,
+          "score": 0.5231
+        },
+        {
+          "id": "4301cf5ba86a8f2c0e61",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 15,
+          "score": 0.4672
+        },
+        {
+          "id": "7994a0713a659f0c49c6",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 16,
+          "score": 0.4672
+        },
+        {
+          "id": "79518c68e914aef89637",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 18,
+          "score": 0.4672
+        },
+        {
+          "id": "ee05d14fa862932e3106",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 17,
+          "score": 0.4672
+        }
+      ],
+      "bm25_ms": 10.5,
+      "semantic_ms": 16.6,
+      "gate_answer": false
+    },
+    {
+      "id": "T33",
+      "type": "无答案",
+      "question": "任课教师本学期的办公室电话号码是多少？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "a438d6f7ba16df971e23",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 43.6929
+        },
+        {
+          "id": "1f44481fc72d4ed1c9dc",
+          "name": "算法与数据结构.pdf",
+          "page": 4,
+          "score": 26.5947
+        },
+        {
+          "id": "d844327606e09e7072a3",
+          "name": "算法与数据结构.pdf",
+          "page": 5,
+          "score": 25.5213
+        },
+        {
+          "id": "c7fbbdcc420d3b527838",
+          "name": "算法与数据结构.pdf",
+          "page": 14,
+          "score": 24.7101
+        },
+        {
+          "id": "0cfc18264544b7b0167c",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 24.2332
+        }
+      ],
+      "semantic": [
+        {
+          "id": "1b8a67f508df121157de",
+          "name": "算法与数据结构.pdf",
+          "page": 25,
+          "score": 0.4609
+        },
+        {
+          "id": "209d9baf67181a1c433b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3,
+          "score": 0.459
+        },
+        {
+          "id": "a438d6f7ba16df971e23",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 0.4409
+        },
+        {
+          "id": "638288086d8b2a38dfe2",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 0.4269
+        },
+        {
+          "id": "85bb28da898ca9a1d464",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 15,
+          "score": 0.4259
+        }
+      ],
+      "bm25_ms": 8.6,
+      "semantic_ms": 18.1,
+      "gate_answer": false
+    },
+    {
+      "id": "T34",
+      "type": "无答案",
+      "question": "学校图书馆 2026 年 11 月 21 日几点开门？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "0cfc18264544b7b0167c",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 62.413
+        },
+        {
+          "id": "638288086d8b2a38dfe2",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 40.7504
+        },
+        {
+          "id": "d844327606e09e7072a3",
+          "name": "算法与数据结构.pdf",
+          "page": 5,
+          "score": 35.4094
+        },
+        {
+          "id": "a438d6f7ba16df971e23",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 21.2283
+        },
+        {
+          "id": "f41d1b10e5db82718e68",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 14,
+          "score": 20.9597
+        }
+      ],
+      "semantic": [
+        {
+          "id": "638288086d8b2a38dfe2",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 0.3924
+        },
+        {
+          "id": "462b285bec2b305f6fd0",
+          "name": "算法与数据结构-图.pdf",
+          "page": 73,
+          "score": 0.3763
+        },
+        {
+          "id": "0cfc18264544b7b0167c",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 0.3747
+        },
+        {
+          "id": "209d9baf67181a1c433b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3,
+          "score": 0.3725
+        },
+        {
+          "id": "ab663d82e445d0b41436",
+          "name": "算法与数据结构-图.pdf",
+          "page": 81,
+          "score": 0.3663
+        }
+      ],
+      "bm25_ms": 8.0,
+      "semantic_ms": 15.6,
+      "gate_answer": false
+    },
+    {
+      "id": "T35",
+      "type": "无答案",
+      "question": "2026 年 11 月最新的 Python 正式版本号是多少？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "638288086d8b2a38dfe2",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 53.4014
+        },
+        {
+          "id": "0cfc18264544b7b0167c",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 45.9042
+        },
+        {
+          "id": "d844327606e09e7072a3",
+          "name": "算法与数据结构.pdf",
+          "page": 5,
+          "score": 32.5338
+        },
+        {
+          "id": "67204dca9c93d3ab8f25",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 12,
+          "score": 29.6995
+        },
+        {
+          "id": "f41d1b10e5db82718e68",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 14,
+          "score": 29.3802
+        }
+      ],
+      "semantic": [
+        {
+          "id": "638288086d8b2a38dfe2",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 0.5341
+        },
+        {
+          "id": "b08af9dad5dc68aa853a",
+          "name": "算法与数据结构.pdf",
+          "page": 128,
+          "score": 0.5322
+        },
+        {
+          "id": "7f9ef0744dde501aa28f",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 11,
+          "score": 0.5317
+        },
+        {
+          "id": "d638b17cf14c5602dee4",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 7,
+          "score": 0.5139
+        },
+        {
+          "id": "51d3f29ca6f937c00fb9",
+          "name": "算法与数据结构.pdf",
+          "page": 149,
+          "score": 0.5083
+        }
+      ],
+      "bm25_ms": 8.5,
+      "semantic_ms": 17.6,
+      "gate_answer": false
+    },
+    {
+      "id": "T36",
+      "type": "无答案",
+      "question": "我这台电脑当前剩余多少 GB 磁盘空间？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "97f26e508507be5bf854",
+          "name": "算法与数据结构-图.pdf",
+          "page": 76,
+          "score": 21.3463
+        },
+        {
+          "id": "7c4f566c500d9c207392",
+          "name": "算法与数据结构.pdf",
+          "page": 39,
+          "score": 19.428
+        },
+        {
+          "id": "59ee49685718c319c322",
+          "name": "算法与数据结构.pdf",
+          "page": 201,
+          "score": 19.174
+        },
+        {
+          "id": "531c6adca9869be0e917",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 100,
+          "score": 19.1417
+        },
+        {
+          "id": "9ffde8311a26d5e15b84",
+          "name": "算法与数据结构-图.pdf",
+          "page": 93,
+          "score": 18.2537
+        }
+      ],
+      "semantic": [
+        {
+          "id": "16899131cd93bd7150f8",
+          "name": "算法与数据结构.pdf",
+          "page": 90,
+          "score": 0.5193
+        },
+        {
+          "id": "4490539434fc50712347",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 22,
+          "score": 0.5119
+        },
+        {
+          "id": "e2aea7694e9e3034a65e",
+          "name": "算法与数据结构.pdf",
+          "page": 90,
+          "score": 0.4935
+        },
+        {
+          "id": "27a74586041c5a6481b1",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 48,
+          "score": 0.4866
+        },
+        {
+          "id": "1315d9fa9a38b29521bc",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 47,
+          "score": 0.4811
+        }
+      ],
+      "bm25_ms": 9.9,
+      "semantic_ms": 17.8,
+      "gate_answer": false
+    },
+    {
+      "id": "T37",
+      "type": "无答案",
+      "question": "明天上海的最低气温是多少？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "5d98dd571d79ad0ef719",
+          "name": "算法与数据结构-图.pdf",
+          "page": 55,
+          "score": 23.2882
+        },
+        {
+          "id": "629f860e474233c9c25c",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 26,
+          "score": 22.7628
+        },
+        {
+          "id": "c8219da80313736f0503",
+          "name": "算法与数据结构-图.pdf",
+          "page": 80,
+          "score": 21.987
+        },
+        {
+          "id": "ab663d82e445d0b41436",
+          "name": "算法与数据结构-图.pdf",
+          "page": 81,
+          "score": 20.5226
+        },
+        {
+          "id": "05a979d58627ff346507",
+          "name": "算法与数据结构-图.pdf",
+          "page": 82,
+          "score": 20.3999
+        }
+      ],
+      "semantic": [
+        {
+          "id": "c98b369dbcaec54eb52b",
+          "name": "算法与数据结构-栈.pdf",
+          "page": 36,
+          "score": 0.3469
+        },
+        {
+          "id": "aa49409486d62ffa057e",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 63,
+          "score": 0.3469
+        },
+        {
+          "id": "e8c04b7c902ba628ceb2",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 55,
+          "score": 0.3469
+        },
+        {
+          "id": "6c72adc306bcae8552b3",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 116,
+          "score": 0.3469
+        },
+        {
+          "id": "1fc421aa63ae3ec7cb40",
+          "name": "算法与数据结构-树与二叉树.pdf",
+          "page": 75,
+          "score": 0.3469
+        }
+      ],
+      "bm25_ms": 6.6,
+      "semantic_ms": 14.6,
+      "gate_answer": false
+    },
+    {
+      "id": "T38",
+      "type": "无答案",
+      "question": "这门课各班 2026 年的考试及格率分别是多少？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "a438d6f7ba16df971e23",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 35.2092
+        },
+        {
+          "id": "4385bf5fd7ea7fa4b0bd",
+          "name": "算法与数据结构.pdf",
+          "page": 159,
+          "score": 29.6787
+        },
+        {
+          "id": "4020117ea1419adb770d",
+          "name": "算法与数据结构.pdf",
+          "page": 25,
+          "score": 29.1149
+        },
+        {
+          "id": "f41d1b10e5db82718e68",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 14,
+          "score": 28.7698
+        },
+        {
+          "id": "f77567aa933a71431173",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 4,
+          "score": 26.5496
+        }
+      ],
+      "semantic": [
+        {
+          "id": "209d9baf67181a1c433b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3,
+          "score": 0.5552
+        },
+        {
+          "id": "6d1c3d32ad96a24a271f",
+          "name": "算法与数据结构-绪论.pdf",
+          "page": 42,
+          "score": 0.464
+        },
+        {
+          "id": "fec189db473040446f61",
+          "name": "算法与数据结构.pdf",
+          "page": 174,
+          "score": 0.4629
+        },
+        {
+          "id": "1649835945ca8d648a30",
+          "name": "算法与数据结构.pdf",
+          "page": 41,
+          "score": 0.4608
+        },
+        {
+          "id": "a4daae4c10193a2737f0",
+          "name": "算法与数据结构.pdf",
+          "page": 46,
+          "score": 0.449
+        }
+      ],
+      "bm25_ms": 10.3,
+      "semantic_ms": 16.5,
+      "gate_answer": true
+    },
+    {
+      "id": "T39",
+      "type": "无答案",
+      "question": "我的这份课程设计最终得分是多少？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "a438d6f7ba16df971e23",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 27.2732
+        },
+        {
+          "id": "dd83fac878745aaf074e",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 104,
+          "score": 26.4451
+        },
+        {
+          "id": "866428ddad8c123d4a4c",
+          "name": "算法与数据结构.pdf",
+          "page": 116,
+          "score": 26.1522
+        },
+        {
+          "id": "963f5ead3a7802b8498d",
+          "name": "算法与数据结构.pdf",
+          "page": 156,
+          "score": 26.0563
+        },
+        {
+          "id": "c8aa0862babad6609608",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 25.253
+        }
+      ],
+      "semantic": [
+        {
+          "id": "462b285bec2b305f6fd0",
+          "name": "算法与数据结构-图.pdf",
+          "page": 73,
+          "score": 0.4992
+        },
+        {
+          "id": "209d9baf67181a1c433b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3,
+          "score": 0.4702
+        },
+        {
+          "id": "43d4ab118e29bcbe29b3",
+          "name": "算法与数据结构-图.pdf",
+          "page": 61,
+          "score": 0.4678
+        },
+        {
+          "id": "c8aa0862babad6609608",
+          "name": "算法与数据结构.pdf",
+          "page": 13,
+          "score": 0.4587
+        },
+        {
+          "id": "180013b99fbf31a9b5eb",
+          "name": "算法与数据结构-查找.pdf",
+          "page": 81,
+          "score": 0.4584
+        }
+      ],
+      "bm25_ms": 9.0,
+      "semantic_ms": 15.2,
+      "gate_answer": false
+    },
+    {
+      "id": "T40",
+      "type": "无答案",
+      "question": "教材纸质版今天在学校书店卖多少钱？",
+      "status": "无答案",
+      "gold_ids": [],
+      "bm25": [
+        {
+          "id": "0cfc18264544b7b0167c",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 60.6227
+        },
+        {
+          "id": "4e7f2a50db136c1dec08",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 45.6672
+        },
+        {
+          "id": "6cc98610123ead5bf876",
+          "name": "算法与数据结构.pdf",
+          "page": 2,
+          "score": 39.3871
+        },
+        {
+          "id": "8e85e89a79a5c3ecf0bd",
+          "name": "算法与数据结构.pdf",
+          "page": 1,
+          "score": 35.9093
+        },
+        {
+          "id": "39d3a620ab1bc871b90e",
+          "name": "算法与数据结构.pdf",
+          "page": 212,
+          "score": 27.9547
+        }
+      ],
+      "semantic": [
+        {
+          "id": "638288086d8b2a38dfe2",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 0.5253
+        },
+        {
+          "id": "0cfc18264544b7b0167c",
+          "name": "算法与数据结构.pdf",
+          "page": 3,
+          "score": 0.4785
+        },
+        {
+          "id": "209d9baf67181a1c433b",
+          "name": "算法与数据结构-排序.pdf",
+          "page": 3,
+          "score": 0.3995
+        },
+        {
+          "id": "39d3a620ab1bc871b90e",
+          "name": "算法与数据结构.pdf",
+          "page": 212,
+          "score": 0.3857
+        },
+        {
+          "id": "0c764861637169fb65e5",
+          "name": "算法与数据结构-线性表.pdf",
+          "page": 24,
+          "score": 0.3845
+        }
+      ],
+      "bm25_ms": 9.0,
+      "semantic_ms": 19.4,
+      "gate_answer": false
+    }
+  ]
+}
