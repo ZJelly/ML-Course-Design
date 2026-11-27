@@ -45,14 +45,6 @@ Ollama 默认地址为 `http://127.0.0.1:11434`。BGE 使用固定修订 `7999e1
 | `app.py` | 旧版 Streamlit 实验入口 |
 | `archive/` | 本地历史计划、临时脚本与过期截图 |
 
-## 验证
-
-```powershell
-.\.venv\Scripts\python.exe -X utf8 -m unittest -q test_core
-.\.venv\Scripts\python.exe -X utf8 -m evaluation.audit_index
-```
-
-冻结 30 题的首轮结果见 `evaluation/holdout_review.md`，配置见 `evaluation/holdout_manifest.json`，当时的提交为 `6a021f6`。当前代码包含后续检索和界面改进。开发诊断保存在 `evaluation/`，原始模型输出与待本人填写的复核表在 `data/evaluation/`。回答正确数和引文支持数仍待本人逐题复核。
 
 ## 静态预览与交付
 
